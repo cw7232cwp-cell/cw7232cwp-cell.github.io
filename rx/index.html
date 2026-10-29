@@ -248,7 +248,7 @@
           <div><p class="eyebrow">AI COACH · 박찬웅 코칭 방식</p><h2>AI 코치에게 질문하기</h2><div class="sub" id="askSub">내 목표 · 기록 · 인바디에 맞춰 운동과 식단을 처방합니다</div></div>
         </div>
         <div class="rx-body">
-          <p class="note" style="display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between"><span><b>Claude 회원이라면</b> 진짜 AI 코치가 내 질문과 인바디 사진을 직접 보고 답해 드려요. 내 Claude 계정으로 쓰니 따로 결제는 없습니다.</span><a class="btn" href="https://claude.ai/artifact/Qc5R3yPsGJyyJRDxhsnzwz" target="_blank" rel="noopener" style="width:auto;margin:0;padding:10px 16px;text-decoration:none">Claude 회원 전용 AI 코치</a></p>
+          <p class="note" style="display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between"><span><b>Claude 회원이라면</b> 진짜 AI 코치가 내 질문과 인바디 사진을 직접 보고 답해 드려요. 내 Claude 계정으로 쓰니 따로 결제는 없습니다. <span style="opacity:.75">(Claude 로그인 필요 · 회원이 아니면 아래 코치 질문하기를 쓰세요)</span></span><a class="btn" href="https://claude.ai/artifact/Qc5R3yPsGJyyJRDxhsnzwz" target="_blank" rel="noopener" style="width:auto;margin:0;padding:10px 16px;text-decoration:none">Claude 회원 전용 AI 코치</a></p>
           <form id="askForm" class="plain" autocomplete="off">
             <div class="field" style="margin:0">
               <label for="askIn">무엇이 고민인가요?</label>
@@ -512,6 +512,22 @@
   </div>
 </footer>
 
+<script>
+/* 스크립트 오류가 나면 빈 화면 대신 안내를 띄운다 (오래된 폰·카톡/인스타 안 브라우저 대비) */
+(function () {
+  var shown = false;
+  function notice() {
+    if (shown || !document.body) return; shown = true;
+    var inApp = /KAKAOTALK|Instagram|FBAN|FBAV|NAVER|Line\//i.test(navigator.userAgent);
+    var d = document.createElement('div');
+    d.setAttribute('role', 'alert');
+    d.style.cssText = 'position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;background:#1d1b17;color:#f2ede4;border:1px solid #c9a86a;border-radius:12px;padding:14px 16px;font:15px/1.5 sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.4)';
+    d.innerHTML = '<b>화면 일부를 불러오지 못했어요.</b><br>' + (inApp ? '오른쪽 위 메뉴(⋮ 또는 ···)에서 <b>다른 브라우저로 열기</b>(크롬·사파리)를 눌러 주세요.' : '새로고침하거나 크롬·사파리 최신 버전으로 열어 주세요.') + ' <a href="https://talk.naver.com/WCSB53" style="color:#d8b26a">문의</a>';
+    document.body.appendChild(d);
+  }
+  window.addEventListener('error', function (e) { if (!e || !e.filename || e.filename.indexOf(location.hostname) < 0) return; notice(); });   // 이 페이지 안 코드 오류만 (외부 CDN 오류는 무시)
+})();
+</script>
 <script>
 (function () {
   var EX = {
@@ -1072,10 +1088,11 @@
   var S = { cfg: null, days: {}, journey: null };
   var REDUCE = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  function today() { return new Date().toLocaleDateString('sv-SE'); }
+  function ymd(d) { var m = d.getMonth() + 1, x = d.getDate(); return d.getFullYear() + '-' + (m < 10 ? '0' : '') + m + '-' + (x < 10 ? '0' : '') + x; }
+  function today() { return ymd(new Date()); }
   function dnum(s) { return Date.parse(s + 'T00:00:00'); }
   function diff(a, b) { return Math.round((dnum(b) - dnum(a)) / 864e5); }
-  function addDays(s, n) { return new Date(dnum(s) + n * 864e5).toLocaleDateString('sv-SE'); }
+  function addDays(s, n) { var d = new Date(dnum(s)); d.setDate(d.getDate() + n); return ymd(d); }
   function md(s) { var p = s.split('-'); return (+p[1]) + '/' + (+p[2]); }
   function wk(s) { return '일월화수목금토'[new Date(dnum(s)).getDay()]; }
   function num(v) { return v === '' || v == null || isNaN(+v) ? null : +v; }
