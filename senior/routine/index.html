@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#11203E">
+<title>되돌리기 루틴 10분 | 보노 시니어 밸런스</title>
+<meta name="description" content="굳은 곳을 풀고, 제자리를 찾고, 깨워서 쓰는 어르신 10분 루틴. 화면과 목소리를 따라 하세요.">
+<meta property="og:title" content="되돌리기 루틴 10분"><meta property="og:description" content="화면과 목소리를 따라 하는 어르신 10분 루틴">
+<link rel="icon" href="../img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--navy:#11203E;--navy2:#1E3054;--gold:#D6A048;--goldink:#8A5B0C;--red:#B83A22;--ink:#161A24;--sub:#4D5564;--line:#D9DEE8;--bg:#F4F6FA;--serif:"Gowun Batang","Nanum Myeongjo","Apple SD Gothic Neo",serif;--sans:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;--pad:clamp(18px,5vw,56px)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:400 19px/1.65 var(--sans);word-break:keep-all;overflow-wrap:break-word;-webkit-text-size-adjust:100%}
+img,svg{display:block;max-width:100%}h1,h2,h3,p,ul,ol{margin:0}ul,ol{padding:0;list-style:none}a{color:inherit}[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1000px;margin:0 auto;padding-inline:var(--pad)}
+h1,h2{font-family:var(--serif);font-weight:700;line-height:1.3;text-wrap:balance}h1{font-size:clamp(38px,7vw,64px)}h1 span{color:var(--gold);display:block}h2{font-size:clamp(28px,4.4vw,38px)}h3{font-size:22px;line-height:1.4}
+section{padding-block:clamp(46px,7vw,80px)}
+.bar{background:#fff;border-bottom:1px solid var(--line)}.bar .wrap{display:flex;justify-content:space-between;align-items:center;padding-block:10px;gap:12px}.bar img{height:38px;width:auto}.bar a{min-height:44px;display:flex;align-items:center;font-weight:600;text-decoration:none}
+.hero{background:var(--navy);color:#fff;padding-block:clamp(36px,6vw,64px)}.hero p{color:#D3DBEA;margin:14px 0 24px;max-width:30em;font-size:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:10px 28px;border-radius:12px;border:2px solid transparent;font:600 20px/1.3 var(--sans);cursor:pointer;text-decoration:none}
+.gold{background:var(--gold);color:var(--navy)}.gold:hover{background:#E4B465}.line{background:transparent;color:inherit;border-color:currentColor}
+.lv{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;border:0;padding:0;margin:0 0 22px}.lv legend{padding:0;margin-bottom:10px;font-weight:600}
+.lv label{background:var(--navy2);border:3px solid transparent;border-radius:14px;padding:16px 18px;cursor:pointer;display:block}.cs{grid-template-columns:repeat(5,1fr)}.lv label:has(input:checked){border-color:var(--gold)}.lv input{accent-color:#D6A048;width:20px;height:20px;vertical-align:-3px;margin-right:8px}.lv b{font-size:21px}.lv small{display:block;font-size:17px;color:#D3DBEA;line-height:1.5;margin-top:4px}
+.safe{background:#FFF3EF;border:2px solid #E4B2A5;border-radius:16px;padding:20px 22px;margin-top:26px}.safe h3{color:var(--red)}.safe li::before{content:"· "}
+.list{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+.it{background:#fff;border:1px solid var(--line);border-radius:14px;display:grid;grid-template-columns:120px 1fr;overflow:hidden}.it svg{background:#E9EEF7;width:120px;height:100%;min-height:112px}.it div{padding:14px 16px}.it b{font-size:20px;display:block}.it span{color:var(--sub);font-size:17px;display:block;line-height:1.5}.it em{font-style:normal;color:var(--goldink);font-weight:600;font-size:16px}
+.ph{font:700 24px var(--serif);color:var(--navy);margin-top:34px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;margin-top:20px;font-size:18px}th,td{text-align:left;padding:13px 16px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--navy);white-space:nowrap}
+.rule{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}.rule li{border-left:4px solid var(--gold);padding:2px 0 2px 16px}.rule b{display:block}.rule span{color:var(--sub)}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;max-width:520px;margin-top:18px}.cal i{font-style:normal;text-align:center;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 0;font-size:17px}.cal i.on{background:var(--gold);border-color:var(--gold);font-weight:600}.cal i.today{outline:3px solid var(--navy)}
+/* 따라 하기 화면 */
+#play{position:fixed;inset:0;z-index:20;background:var(--navy);color:#fff;display:flex;flex-direction:column;overflow:auto}
+#play .top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 16px;font-size:18px}#play .top button{min-height:48px;background:none;border:2px solid #ffffff70;border-radius:10px;color:#fff;font:600 17px var(--sans);padding:4px 16px;cursor:pointer}
+.prog{height:8px;background:#ffffff25}.prog i{display:block;height:100%;background:var(--gold);width:0}
+.mid{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:1000px;width:100%;margin:0 auto;padding:14px 18px;align-items:center;min-height:0}
+#pf{background:#E9EEF7;border-radius:18px}#pf svg{width:100%;max-height:42vh}
+#pf.flip svg,#pf.flip video{transform:scaleX(-1)}
+#pf{position:relative;overflow:hidden}#pf video{display:block;width:100%;max-height:42vh;object-fit:contain;background:#E9EEF7}
+.it video{display:block;width:120px;height:100%;min-height:112px;object-fit:cover;background:#E9EEF7}
+.ai{position:absolute;right:10px;bottom:8px;background:rgba(17,32,62,.72);color:#fff;font-size:13px;padding:2px 8px;border-radius:8px}
+.trn{display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:24px;align-items:start;margin-top:18px}.trn video{width:100%;aspect-ratio:9/16;border-radius:14px;background:#000;display:block}.trn .warn{background:#FFF4E5;border-left:4px solid var(--red);padding:12px 16px;border-radius:8px;margin-top:14px;font-size:17px}@media (max-width:640px){.trn{grid-template-columns:1fr}.trn video{max-width:320px;margin:0 auto}}
+.ainote{color:var(--sub);font-size:16px;margin:-6px 0 14px}
+.say em{font-style:normal;color:var(--gold);font-weight:600}.say h2{font-size:clamp(32px,6vw,46px)}.say p{font-size:clamp(19px,2.6vw,23px);margin-top:8px;color:#E4E9F3;min-height:3.2em}
+.cnt{font:700 clamp(58px,13vw,104px)/1 var(--serif);color:var(--gold);margin-top:8px;font-variant-numeric:tabular-nums}.cnt small{font:500 20px var(--sans);color:#D3DBEA;margin-left:10px}
+.ctl{display:grid;grid-template-columns:1fr 1.5fr 1fr;gap:10px;max-width:1000px;width:100%;margin:0 auto;padding:8px 18px}.ctl .btn{padding:8px}
+.hurt{max-width:964px;width:calc(100% - 36px);margin:6px auto 16px;min-height:56px;border-radius:12px;border:0;background:var(--red);color:#fff;font:600 19px var(--sans);cursor:pointer}
+#over{position:fixed;inset:0;z-index:30;background:#0B1528F2;color:#fff;display:flex;align-items:center;justify-content:center;padding:20px;overflow:auto}#over .box{background:#fff;color:var(--ink);border-radius:20px;padding:26px 24px;max-width:540px;width:100%}#over p{margin-top:10px}#over .btn{width:100%;margin-top:14px}#over .navy{background:var(--navy);color:#fff}
+footer{background:#fff;border-top:1px solid var(--line);padding-block:28px;font-size:16px;color:var(--sub)}
+.sheet{display:none}
+@media (max-width:760px){.lv,.list,.rule{grid-template-columns:1fr}.cs{grid-template-columns:1fr 1fr}.cs label{padding:12px 14px}.cs label:first-of-type{grid-column:1/-1}.lv small{font-size:16px}.mid{grid-template-columns:1fr;gap:8px;align-content:center;padding-block:8px}#pf svg,#pf video{max-height:30vh}.say p{min-height:0}body{font-size:18px}
+tr{display:block;padding:10px 16px;border-bottom:1px solid var(--line)}th,td{display:block;border:0;padding:1px 0}}
+@media print{@page{size:A4;margin:12mm}body{background:#fff;font-size:12pt;line-height:1.4}body>*:not(.sheet){display:none!important}.sheet{display:block}.sheet h2{font-size:22pt}.sheet table{font-size:11pt;margin-top:8px;border-radius:0}.sheet tr{display:table-row}.sheet th,.sheet td{display:table-cell;border:1px solid #888;padding:5px 8px}.sheet .g td{height:26px;min-width:40px}}
+</style></head><body>
+<div class="bar"><div class="wrap"><a href="../"><img src="../img/logo.png" alt="보노 시니어 밸런스" width="900" height="191"></a><a href="../#test">내 몸 테스트</a></div></div>
+<header class="hero"><div class="wrap">
+  <h1>되돌리기 루틴<span>하루 10분, 다섯 가지</span></h1>
+  <p>굳은 곳을 풀고, 제자리를 찾고, 깨워서 씁니다. 화면의 영상과 목소리를 따라 하세요.</p>
+  <fieldset class="lv cs" id="cs"><legend>오늘 되돌리고 싶은 곳</legend></fieldset>
+  <fieldset class="lv" id="lv"><legend>오늘 할 수 있는 만큼 고르세요</legend>
+    <label><input type="radio" name="l" value="0" checked><b>앉아서</b><small>처음이거나, 서 있기 불안한 분</small></label>
+    <label><input type="radio" name="l" value="1"><b>의자 잡고</b><small>의자를 잡고 편하게 설 수 있는 분</small></label>
+    <label><input type="radio" name="l" value="2"><b>매트</b><small>바닥에서 혼자 일어나고, 무릎이 아프지 않은 분</small></label></fieldset>
+  <button class="btn gold" id="go">10분 루틴 시작</button>
+</div></header>
+<section><div class="wrap">
+  <h2 id="hm">오늘 할 동작</h2>
+  <p class="ainote">동작 영상은 AI로 만든 가상의 어르신이에요. 실제 회원이 아닙니다.</p>
+  <div id="plan"></div>
+  <div class="safe"><h3>시작하기 전에</h3><ul><li>팔걸이와 바퀴가 없는 의자를 벽에 붙이세요.</li><li>서서 하는 동작이 불안하면 옆에 사람이 있을 때 하세요.</li><li>심장병, 뇌졸중, 심한 골다공증이 있거나 최근 수술했다면 먼저 의사에게 물어보세요.</li><li><b>인공 고관절이나 인공 무릎 수술</b>을 받았다면 다리 얹기, 무릎 당기기, 매트 동작은 의사에게 물어본 뒤에 하세요.</li><li>아프면 줄이고, 어지러우면 멈추세요.</li></ul></div>
+</div></section>
+<section style="background:#fff"><div class="wrap">
+  <h2>몸이 가벼운 날, 바닥 스트레칭</h2>
+  <div class="trn"><video src="v/stretch.mp4" poster="v/stretch.jpg" controls muted playsinline loop preload="none"></video>
+  <div><p><b>팀보노짐 트레이너가 직접 보여 드리는 20초 고관절 스트레칭</b>이에요. 오래 앉아 있어 굳은 엉덩이와 허벅지 앞쪽을 풀어 줍니다.</p>
+  <p style="color:var(--sub)">영상 속 동작을 다 따라 하지 않아도 됩니다. 되는 동작만 천천히, 편한 데까지만 하세요. <b>뒷부분의 공을 들고 깊게 쪼그려 앉는 동작은 따라 하지 마세요.</b></p>
+  <p class="warn"><b>매트 단계인 분만 하세요.</b> 바닥에서 혼자 일어나기 어렵거나, 무릎을 꿇으면 아프거나, 인공 고관절·인공 무릎 수술을 받았다면 하지 말고 위의 의자 루틴만 하세요.</p></div></div>
+</div></section>
+<section style="background:#fff"><div class="wrap">
+  <h2>8주 동안 이렇게 올라갑니다</h2>
+  <table><tbody><tr><th>월</th><td><b>온몸</b></td><td>매주 빠지지 않는 기본</td></tr><tr><th>화</th><td><b>골반</b></td><td>일주일에 4번 할 때부터</td></tr><tr><th>수</th><td><b>무릎</b></td><td>매주 빠지지 않는 기본</td></tr><tr><th>목</th><td><b>몸통</b></td><td>일주일에 5번 할 때부터</td></tr><tr><th>금</th><td><b>허리</b></td><td>매주 빠지지 않는 기본</td></tr><tr><th>주말</th><td><b>쉬기</b></td><td>가볍게 걷기</td></tr></tbody></table>
+  <table><tbody id="weeks"></tbody></table>
+  <ul class="rule"><li><b>덜 되는 쪽을 먼저</b><span>테스트에서 덜 돌아가거나 덜 올라간 쪽부터 시작합니다.</span></li><li><b>세지 않게, 부드럽게</b><span>끝까지 밀지 말고 편하게 가는 데까지만 갑니다.</span></li><li><b>다음 날 몸으로 확인</b><span>다음 날 더 아프면 한 단계 쉬운 것으로 내려옵니다.</span></li></ul>
+</div></section>
+<section><div class="wrap">
+  <h2>이번 달 한 날</h2><p id="calt" style="margin-top:8px"></p><div class="cal" id="cal"></div>
+  <p style="color:var(--sub);margin-top:12px;font-size:17px">기록은 이 기기에만 남습니다.</p>
+  <div style="margin-top:22px"><button class="btn" style="background:var(--navy);color:#fff" id="print">종이로 뽑기 (동작표 + 8주 출석표)</button></div>
+</div></section>
+<footer><div class="wrap">일반 건강 정보이며 의사의 진단이나 치료를 대신하지 않습니다. 보노 시니어 밸런스 · 팀보노짐 · 031-221-7522</div></footer>
+
+<div id="play" hidden role="dialog" aria-modal="true" aria-label="루틴 따라 하기">
+  <div class="top"><span id="pn"></span><span style="display:flex;gap:8px"><button id="snd" aria-pressed="true">목소리 켜짐</button><button id="quit">끝내기</button></span></div>
+  <div class="prog"><i id="pb"></i></div>
+  <div class="mid"><div id="pf"></div><div class="say"><em id="pp"></em><h2 id="pt"></h2><p id="pd"></p><div class="cnt"><span id="pc"></span><small id="pu"></small></div></div></div>
+  <div class="ctl"><button class="btn line" id="prev">이전</button><button class="btn gold" id="pause">잠깐 멈춤</button><button class="btn line" id="next">다음</button></div>
+  <button class="hurt" id="hurt">아파요 · 어지러워요</button>
+</div>
+<div id="over" hidden role="dialog" aria-modal="true"><div class="box" id="ob"></div></div>
+<div class="sheet"><h2>보노 시니어 밸런스 · 되돌리기 루틴</h2><p id="sl"></p><table><tbody id="sp"></tbody></table><h2 style="margin-top:14px">8주 출석표</h2><p>한 날에 ○ 하세요.</p><table class="g"><tbody id="sg"></tbody></table><p style="margin-top:8px">아프면 줄이고, 어지러우면 멈추세요. 가슴 통증, 심한 숨참, 말이 어눌함, 한쪽 힘 빠짐이 있으면 119.</p></div>
+<script>
+(function(){
+var N='#11203E',L='#8C9AB5',G='#D6A048',W=9;
+var chair=[[[56,124],[112,124]],[[58,124],[54,66]],[[62,124],[60,168]],[[106,124],[108,168]]];
+var chairR=[[[138,124],[186,124]],[[138,124],[140,88]],[[142,124],[140,168]],[[182,124],[184,168]]];
+var chairL=[[[14,124],[58,124]],[[58,124],[56,94]],[[18,124],[16,168]],[[54,124],[56,168]]];
+/* h:머리 [A,B], s:선 [[색, A점들, B점들]] */
+var P={
+ankle:{c:chair,h:[[86,44],[86,44]],s:[[N,[[86,66],[86,116],[130,116],[130,162],[152,146]],[[86,66],[86,116],[130,116],[130,162],[154,166]]],[N,[[86,72],[96,96],[112,108]],[[86,72],[96,96],[112,108]]]]},
+chest:{c:[[[66,134],[134,134]],[[70,134],[68,168]],[[130,134],[132,168]]],h:[[100,44],[100,42]],s:[[N,[[100,66],[100,124]],[[100,64],[100,124]]],[N,[[100,124],[82,132],[80,166]],[[100,124],[82,132],[80,166]]],[N,[[100,124],[118,132],[120,166]],[[100,124],[118,132],[120,166]]],[G,[[100,72],[76,92],[94,100]],[[100,70],[66,78],[34,70]]],[G,[[100,72],[124,92],[106,100]],[[100,70],[134,78],[166,70]]]]},
+stand:{c:chair,h:[[92,44],[126,30]],s:[[N,[[88,66],[86,116],[130,116],[122,164],[142,166]],[[122,52],[120,104],[124,134],[122,164],[142,166]]],[G,[[88,72],[108,92],[134,90]],[[122,60],[142,76],[164,72]]]]},
+sit:{c:chair,h:[[92,44],[126,30]],s:[[N,[[88,66],[86,116],[130,116],[122,164],[142,166]],[[122,52],[120,104],[124,134],[122,164],[142,166]]],[G,[[88,72],[108,88],[94,78]],[[122,60],[140,78],[126,66]]]]},
+knee:{c:chair,h:[[86,44],[86,44]],s:[[L,[[86,116],[130,116],[130,164],[150,166]],[[86,116],[130,116],[130,164],[150,166]]],[N,[[86,66],[86,116]],[[86,66],[86,116]]],[G,[[86,116],[130,116],[130,162],[150,164]],[[86,116],[126,92],[134,138],[154,138]]],[N,[[86,72],[92,96],[84,116]],[[86,72],[92,96],[84,116]]]]},
+wall:{c:[[[48,14],[48,172]]],h:[[88,44],[68,36]],s:[[N,[[74,66],[60,88],[62,112],[66,138],[62,164],[84,166]],[[64,58],[60,86],[62,112],[66,138],[62,164],[84,166]]],[G,[[72,70],[80,92],[78,114]],[[64,62],[70,88],[70,112]]]]},
+pelvis:{c:chair.slice(0,1).concat(chair.slice(2)),h:[[104,56],[88,44]],s:[[N,[[94,74],[76,94],[86,116]],[[88,66],[92,92],[86,116]]],[N,[[86,116],[130,116],[130,164],[150,166]],[[86,116],[130,116],[130,164],[150,166]]],[G,[[94,80],[104,96],[112,110]],[[88,72],[98,92],[108,108]]]]},
+twist:{c:[[[66,134],[134,134]],[[70,134],[68,168]],[[130,134],[132,168]]],h:[[94,44],[106,44]],s:[[N,[[100,66],[100,124]],[[100,66],[100,124]]],[N,[[100,124],[82,132],[80,166]],[[100,124],[82,132],[80,166]]],[N,[[100,124],[118,132],[120,166]],[[100,124],[118,132],[120,166]]],[G,[[92,70],[60,82],[78,92]],[[84,72],[104,94],[122,88]]],[G,[[116,72],[96,94],[78,88]],[[108,70],[140,82],[122,92]]]]},
+heel:{c:chairR,h:[[92,38],[94,28]],s:[[N,[[92,60],[92,110],[92,138]],[[94,50],[94,100],[94,128]]],[G,[[92,138],[90,164],[110,166]],[[94,128],[92,152],[110,166]]],[N,[[92,68],[114,92],[138,90]],[[94,58],[116,84],[138,90]]]]},
+shift:{c:chairL,h:[[92,36],[118,36]],s:[[N,[[94,58],[96,108]],[[116,58],[114,108]]],[N,[[96,108],[88,138],[84,166]],[[114,108],[98,138],[84,166]]],[N,[[96,108],[114,138],[128,166]],[[114,108],[122,138],[128,166]]],[G,[[94,66],[74,86],[58,94]],[[116,66],[86,84],[58,94]]],[N,[[94,66],[110,88],[112,110]],[[116,66],[130,88],[132,110]]]]},
+tandem:{c:chairR,h:[[98,36],[102,36]],s:[[N,[[99,58],[100,108]],[[101,58],[100,108]]],[L,[[100,108],[92,136],[82,166],[100,166]],[[100,108],[92,136],[82,166],[100,166]]],[G,[[100,108],[108,136],[104,166],[124,166]],[[100,108],[108,136],[104,166],[124,166]]],[N,[[99,66],[76,82],[58,92]],[[101,66],[78,84],[60,98]]],[N,[[99,66],[122,84],[140,98]],[[101,66],[124,82],[142,92]]]]},
+walk:{c:[[[12,130],[44,130]],[[14,130],[12,86]],[[16,130],[14,168]],[[42,130],[44,168]]],h:[[100,36],[122,36]],s:[[N,[[98,58],[96,108]],[[120,58],[118,108]]],[L,[[96,108],[114,136],[118,164],[134,166]],[[118,108],[114,138],[92,160],[104,168]]],[G,[[96,108],[90,138],[68,160],[82,168]],[[118,108],[136,136],[140,164],[156,166]]],[N,[[98,66],[84,88],[88,106]],[[120,66],[128,88],[142,98]]]]},
+breath:{c:[[[66,134],[134,134]],[[70,134],[68,168]],[[130,134],[132,168]]],h:[[100,46],[100,42]],s:[[N,[[100,68],[100,124]],[[100,64],[100,124]]],[N,[[100,124],[82,132],[80,166]],[[100,124],[82,132],[80,166]]],[N,[[100,124],[118,132],[120,166]],[[100,124],[118,132],[120,166]]],[G,[[100,74],[78,98],[92,108]],[[100,70],[72,94],[86,106]]],[G,[[100,74],[122,98],[108,108]],[[100,70],[128,94],[114,106]]]]},
+kt:{c:[[[66,134],[134,134]],[[70,134],[68,168]],[[130,134],[132,168]]],h:[[100,44],[110,44]],s:[[N,[[100,66],[100,124]],[[104,66],[100,124]]],[N,[[100,124],[82,132],[80,166]],[[100,124],[82,132],[80,166]]],[G,[[100,124],[118,132],[120,166]],[[100,124],[126,108],[126,146]]],[N,[[92,72],[78,94],[96,96]],[[90,72],[110,92],[130,84]]],[N,[[108,72],[122,94],[104,96]],[[116,72],[138,90],[130,84]]]]},
+hk:{c:[],h:[[100,50],[100,50]],s:[[L,[[60,170],[118,170]],[[60,170],[118,170]]],[N,[[100,72],[100,120]],[[100,72],[100,120]]],[N,[[100,120],[102,162],[70,164]],[[100,120],[102,162],[70,164]]],[G,[[100,120],[108,162],[80,166],[70,166]],[[100,120],[142,122],[142,164],[160,166]]],[N,[[100,78],[116,98],[128,78]],[[100,78],[128,90],[150,74]]]]},
+seatshift:{c:[[[56,134],[144,134]],[[62,134],[60,168]],[[138,134],[140,168]]],h:[[88,46],[112,46]],s:[[N,[[90,68],[98,124]],[[110,68],[102,124]]],[N,[[98,124],[82,132],[80,166]],[[102,124],[82,132],[80,166]]],[N,[[98,124],[118,132],[120,166]],[[102,124],[118,132],[120,166]]],[G,[[90,76],[70,98],[64,120]],[[110,76],[92,98],[86,118]]],[G,[[90,76],[110,98],[114,118]],[[110,76],[130,98],[136,120]]]]},
+lean:{c:chair,h:[[92,44],[120,62]],s:[[N,[[88,66],[86,116],[130,116],[124,164],[144,166]],[[108,78],[86,116],[130,116],[124,164],[144,166]]],[G,[[88,72],[104,94],[124,112]],[[108,82],[122,98],[132,112]]]]},
+seatheel:{c:chair,h:[[86,44],[86,44]],s:[[N,[[86,66],[86,116],[130,116]],[[86,66],[86,116],[130,110]]],[G,[[130,116],[130,162],[152,166]],[[130,110],[132,152],[152,166]]],[N,[[86,72],[96,96],[112,108]],[[86,72],[96,96],[112,106]]]]},
+march:{c:chairL,h:[[100,36],[100,36]],s:[[N,[[100,58],[100,108]],[[100,58],[100,108]]],[N,[[100,108],[92,138],[90,166]],[[100,108],[92,138],[90,166]]],[G,[[100,108],[108,138],[110,166]],[[100,108],[122,116],[118,146]]],[N,[[100,66],[78,86],[58,94]],[[100,66],[78,86],[58,94]]],[N,[[100,66],[120,88],[122,108]],[[100,66],[122,84],[130,70]]]]},
+tall:{c:[[[48,14],[48,172]]],h:[[76,40],[68,36]],s:[[N,[[68,62],[62,88],[62,112],[66,138],[62,164],[84,166]],[[64,58],[60,86],[62,112],[62,138],[62,164],[84,166]]],[G,[[68,66],[76,90],[74,112]],[[64,62],[68,88],[68,112]]]]},
+cat:{c:[],h:[[40,106],[44,128]],s:[[G,[[64,116],[106,126],[146,118]],[[66,114],[106,96],[146,120]]],[N,[[64,116],[64,142],[64,168]],[[66,114],[64,142],[64,168]]],[N,[[146,118],[146,166],[176,168]],[[146,120],[146,166],[176,168]]]]},
+hug:{c:chair,h:[[86,44],[86,44]],s:[[L,[[86,116],[130,116],[130,164],[150,166]],[[86,116],[130,116],[130,164],[150,166]]],[N,[[86,66],[86,116]],[[86,66],[86,116]]],[G,[[86,116],[130,116],[130,162],[150,164]],[[86,116],[116,90],[128,132],[148,134]]],[N,[[86,72],[102,94],[122,108]],[[86,72],[104,92],[124,108]]]]},
+lhug:{c:[],h:[[32,154],[32,154]],s:[[L,[[104,160],[136,126],[156,166],[170,166]],[[104,160],[136,126],[156,166],[170,166]]],[N,[[52,158],[104,160]],[[52,158],[104,160]]],[G,[[104,160],[134,124],[154,164],[168,164]],[[104,160],[94,116],[126,128],[138,120]]],[N,[[56,156],[78,146],[98,160]],[[56,156],[80,138],[104,122]]]]},
+lbutter:{c:[],h:[[32,154],[32,154]],s:[[N,[[52,158],[104,160]],[[52,158],[104,160]]],[L,[[104,160],[138,118],[150,164]],[[104,160],[126,138],[150,164]]],[G,[[104,160],[138,120],[152,166]],[[104,160],[146,152],[152,166]]]]},
+chop:{c:[[[66,134],[134,134]],[[70,134],[68,168]],[[130,134],[132,168]]],h:[[96,44],[104,46]],s:[[N,[[100,66],[100,124]],[[100,66],[100,124]]],[N,[[100,124],[82,132],[80,166]],[[100,124],[82,132],[80,166]]],[N,[[100,124],[118,132],[120,166]],[[100,124],[118,132],[120,166]]],[G,[[86,72],[72,56],[60,40]],[[88,72],[112,98],[138,116]]],[G,[[114,72],[88,54],[60,40]],[[114,72],[132,94],[138,116]]]]},
+hinge:{c:chairR,h:[[94,38],[112,68]],s:[[N,[[92,60],[88,110]],[[96,82],[60,108]]],[G,[[88,110],[90,138],[84,166],[104,166]],[[60,108],[86,134],[84,166],[104,166]]],[N,[[92,68],[114,90],[138,90]],[[96,84],[118,94],[138,90]]]]},
+sideup:{c:[[[66,134],[134,134]],[[70,134],[68,168]],[[130,134],[132,168]]],h:[[90,54],[100,42]],s:[[N,[[93,74],[100,124]],[[100,64],[100,124]]],[N,[[100,124],[82,132],[80,166]],[[100,124],[82,132],[80,166]]],[N,[[100,124],[118,132],[120,166]],[[100,124],[118,132],[120,166]]],[G,[[93,80],[70,102],[64,130]],[[100,70],[74,98],[64,130]]],[N,[[93,80],[116,100],[114,118]],[[100,70],[124,92],[116,114]]]]},
+wallside:{c:[[[36,14],[36,172]]],h:[[80,46],[92,38]],s:[[N,[[84,66],[104,112]],[[95,58],[107,108]]],[N,[[104,112],[112,140],[114,166]],[[107,108],[112,138],[114,166]]],[N,[[104,112],[126,138],[134,166]],[[107,108],[126,138],[134,166]]],[G,[[84,72],[62,92],[42,74]],[[95,64],[66,88],[42,72]]],[N,[[84,72],[112,88],[108,108]],[[95,64],[122,84],[114,104]]]]},
+fig4:{c:[[[66,134],[134,134]],[[70,134],[68,168]],[[130,134],[132,168]]],h:[[100,44],[100,50]],s:[[N,[[100,66],[100,124]],[[100,72],[100,124]]],[N,[[100,124],[82,132],[80,166]],[[100,124],[82,132],[80,166]]],[G,[[100,124],[118,132],[120,166]],[[100,124],[138,120],[90,130]]],[N,[[90,74],[76,96],[84,114]],[[90,80],[76,100],[88,120]]],[N,[[110,74],[124,96],[116,114]],[[110,80],[128,98],[134,114]]]]},
+rock:{c:[],h:[[42,106],[68,140]],s:[[G,[[64,116],[104,116],[142,118]],[[90,134],[124,136],[158,146]]],[N,[[64,116],[58,142],[50,168]],[[90,134],[70,152],[50,168]]],[N,[[142,118],[142,166],[178,168]],[[158,146],[142,166],[178,168]]]]},
+butter:{c:[[[66,134],[134,134]],[[70,134],[68,168]],[[130,134],[132,168]]],h:[[100,44],[100,44]],s:[[N,[[100,66],[100,124]],[[100,66],[100,124]]],[G,[[100,124],[88,134],[88,166]],[[100,124],[62,130],[72,166]]],[G,[[100,124],[112,134],[112,166]],[[100,124],[138,130],[128,166]]],[N,[[90,74],[78,98],[86,124]],[[90,74],[72,98],[66,120]]],[N,[[110,74],[122,98],[114,124]],[[110,74],[128,98],[134,120]]]]},
+tap:{c:[[[66,134],[134,134]],[[70,134],[68,168]],[[130,134],[132,168]]],h:[[100,44],[100,44]],s:[[N,[[100,66],[100,124]],[[100,66],[100,124]]],[N,[[100,124],[82,132],[80,166]],[[100,124],[82,132],[80,166]]],[G,[[100,124],[118,132],[120,166]],[[100,124],[138,132],[166,164]]],[N,[[90,74],[72,94],[84,112]],[[90,74],[72,94],[84,112]]],[N,[[110,74],[128,94],[116,112]],[[110,74],[128,94],[116,112]]]]},
+sidestep:{c:chairL,h:[[100,36],[104,36]],s:[[N,[[100,58],[100,108]],[[104,58],[104,108]]],[N,[[100,108],[94,138],[92,166]],[[104,108],[96,138],[92,166]]],[G,[[100,108],[106,138],[108,166]],[[104,108],[126,136],[146,166]]],[N,[[100,66],[78,86],[58,94]],[[104,66],[80,86],[58,94]]],[N,[[100,66],[118,86],[112,106]],[[104,66],[124,86],[118,106]]]]},
+squeeze:{c:chair,h:[[88,52],[86,40]],s:[[N,[[88,74],[86,116]],[[86,62],[86,112]]],[G,[[86,116],[130,116],[130,164],[150,166]],[[86,112],[130,114],[130,164],[150,166]]],[N,[[88,80],[98,100],[112,112]],[[86,68],[96,92],[110,106]]]]},
+kick:{c:chairR,h:[[94,38],[96,38]],s:[[N,[[92,60],[90,110]],[[95,60],[92,110]]],[N,[[90,110],[92,138],[90,166],[108,166]],[[92,110],[94,138],[90,166],[108,166]]],[G,[[90,110],[88,138],[84,166]],[[92,110],[74,136],[52,158]]],[N,[[92,68],[114,90],[138,90]],[[95,68],[116,90],[138,90]]]]},
+bridge:{c:[],h:[[32,156],[32,156]],s:[[G,[[52,160],[102,162]],[[52,160],[104,126]]],[N,[[102,162],[142,124],[146,166],[164,166]],[[104,126],[142,118],[146,166],[164,166]]],[N,[[54,164],[76,166],[98,168]],[[54,164],[76,166],[98,168]]]]},
+open:{c:[[[66,134],[134,134]],[[70,134],[68,168]],[[130,134],[132,168]]],h:[[98,48],[110,44]],s:[[N,[[100,66],[100,124]],[[100,66],[100,124]]],[N,[[100,124],[66,130],[62,166]],[[100,124],[66,130],[62,166]]],[N,[[100,124],[134,130],[138,166]],[[100,124],[134,130],[138,166]]],[N,[[90,74],[70,96],[66,120]],[[90,74],[70,96],[66,120]]],[G,[[110,74],[122,96],[132,118]],[[110,72],[138,58],[166,40]]]]},
+kneeext:{c:chair,h:[[86,44],[86,44]],s:[[L,[[86,116],[130,116],[130,164],[150,166]],[[86,116],[130,116],[130,164],[150,166]]],[N,[[86,66],[86,116]],[[86,66],[86,116]]],[G,[[86,116],[130,116],[130,162],[150,164]],[[86,116],[130,114],[170,124],[178,106]]],[N,[[86,72],[92,96],[84,116]],[[86,72],[92,96],[84,116]]]]},
+slide:{c:chair,h:[[86,44],[86,44]],s:[[L,[[86,116],[130,116],[130,164],[150,166]],[[86,116],[130,116],[130,164],[150,166]]],[N,[[86,66],[86,116]],[[86,66],[86,116]]],[G,[[86,116],[130,116],[154,160],[174,166]],[[86,116],[130,116],[114,160],[132,166]]],[N,[[86,72],[92,96],[84,116]],[[86,72],[92,96],[84,116]]]]},
+stepback:{c:chairR,h:[[94,38],[94,46]],s:[[N,[[92,60],[90,110]],[[92,68],[88,118]]],[N,[[90,110],[96,138],[94,166],[112,166]],[[88,118],[108,140],[94,166],[112,166]]],[G,[[90,110],[88,138],[84,166]],[[88,118],[76,144],[46,164]]],[N,[[92,68],[114,90],[138,90]],[[92,76],[116,92],[138,90]]]]},
+cross:{c:[[[66,134],[134,134]],[[70,134],[68,168]],[[130,134],[132,168]]],h:[[100,44],[106,50]],s:[[N,[[100,66],[100,124]],[[104,72],[100,124]]],[N,[[100,124],[82,132],[80,166]],[[100,124],[82,132],[80,166]]],[G,[[100,124],[118,132],[120,166]],[[100,124],[116,106],[116,146]]],[G,[[90,72],[68,88],[86,74]],[[92,78],[102,100],[94,80]]],[N,[[110,72],[132,88],[114,74]],[[114,78],[136,92],[118,80]]]]},
+reach:{c:chair,h:[[86,44],[90,44]],s:[[L,[[86,116],[130,116],[130,164],[150,166]],[[86,116],[130,116],[130,164],[150,166]]],[N,[[86,66],[86,116]],[[90,66],[86,116]]],[G,[[86,116],[130,116],[130,162],[150,164]],[[86,116],[130,114],[168,126],[176,108]]],[G,[[86,72],[96,94],[112,104]],[[90,72],[122,82],[152,90]]]]},
+anklerock:{c:chairR,h:[[94,38],[104,40]],s:[[N,[[92,60],[90,110]],[[102,62],[100,112]]],[G,[[90,110],[96,138],[92,166],[112,166]],[[100,112],[122,140],[92,166],[112,166]]],[N,[[90,110],[76,138],[60,164]],[[100,112],[82,138],[60,164]]],[N,[[92,68],[114,90],[138,90]],[[102,70],[120,90],[138,90]]]]}};
+var S='http://www.w3.org/2000/svg',still=matchMedia('(prefers-reduced-motion:reduce)').matches,$=function(i){return document.getElementById(i)};
+function el(n,a,p){var e=document.createElementNS(S,n);for(var k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e}
+function make(box,name){var p=P[name],svg=el('svg',{viewBox:'0 0 200 185','aria-hidden':'true'},box),o={p:p,l:[],svg:svg,on:true};el('line',{x1:8,y1:173,x2:192,y2:173,stroke:'#B9C4D8','stroke-width':4},svg);
+ p.c.forEach(function(q){el('line',{x1:q[0][0],y1:q[0][1],x2:q[1][0],y2:q[1][1],stroke:'#A9B5CC','stroke-width':6,'stroke-linecap':'round'},svg)});
+ p.s.forEach(function(s){o.l.push(el('polyline',{fill:'none',stroke:s[0],'stroke-width':9,'stroke-linecap':'round','stroke-linejoin':'round'},svg))});o.h=el('circle',{r:16,fill:N},svg);draw(o,still?1:0);return o}
+function mix(a,b,t){return [a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t]}
+function draw(o,t){var h=mix(o.p.h[0],o.p.h[1],t);o.h.setAttribute('cx',h[0]);o.h.setAttribute('cy',h[1]);o.p.s.forEach(function(s,i){o.l[i].setAttribute('points',s[1].map(function(a,j){return mix(a,s[2][j],t).map(function(v){return v.toFixed(1)}).join(',')}).join(' '))})}
+/* 동작: [단계, 초, [앉아서],[의자 잡고],[매트]]  각 [그림, 이름, 설명, 양쪽?] */
+var A=['굳은 곳을 푼다','제자리를 찾는다','깨워서 쓴다'];
+var C=[
+{n:'온몸',s:'처음이면 여기부터',m:[
+[0,45,['breath','숨으로 깨우기','두 손을 갈비뼈에 대고 코로 들이쉬고, 입으로 길게 내쉽니다.']],
+[0,45,['ankle','발끝 당기기','발끝을 몸 쪽으로 당겼다가 천천히 내립니다.']],
+[0,45,['chest','가슴 펴기','두 팔을 옆으로 열며 들이쉬고, 모으며 내쉽니다.']],
+[1,45,['pelvis','골반 굴리기','골반을 뒤로 둥글렸다가 앞으로 천천히 세웁니다.']],
+[1,60,['twist','몸통 돌리기','골반은 정면에 두고 가슴만 좌우로 천천히 돌립니다. 세게 비틀지 마세요.']],
+[1,60,['kt','무릎 들고 돌리기','한쪽 무릎을 들면서 가슴을 그쪽으로 돌립니다. 내려놓고 다시 합니다.',1],0,['hk','한 무릎 세우고 돌리기','무릎 밑에 방석을 깔고 무릎으로 섭니다. 한쪽 다리를 세우면서 가슴을 그쪽으로 천천히 돌립니다.',1]],
+[1,60,['kt','무릎 들고 돌리기 한 번 더','아까보다 작고 부드럽게 합니다. 숨을 내쉬며 돌립니다.',1],0,['hk','한 무릎 세우고 돌리기 한 번 더','두 다리를 번갈아 세우며 부드럽게 이어 갑니다. 숨을 내쉬며 돌립니다.']],
+[2,45,['seatheel','앉아서 뒤꿈치 들기','발끝은 바닥에 두고 뒤꿈치만 들었다 내립니다.'],['heel','뒤꿈치 들기','의자 등받이를 두 손으로 잡고 뒤꿈치를 천천히 들었다 내립니다.']],
+[2,45,['seatshift','앉아서 무게 옮기기','몸무게를 왼쪽 엉덩이, 오른쪽 엉덩이로 천천히 옮깁니다.'],['shift','무게 옮기기','의자를 잡고 몸무게를 왼발, 오른발로 천천히 옮깁니다.']],
+[2,45,['lean','숙였다 세우기','허리를 편 채 상체를 앞으로 숙였다가 세웁니다. 일어나기 전 동작입니다.'],['stand','천천히 일어서기','상체를 숙이며 일어섰다가 천천히 앉습니다. 필요하면 손으로 짚으세요.']],
+[2,30,['knee','앉아서 걷기','허리를 세우고 무릎을 번갈아 가볍게 듭니다.'],['march','제자리 걷기','의자를 잡고 바르게 서서 무릎을 번갈아 가볍게 듭니다.']]
+]},
+{n:'골반',s:'오래 앉아 다리가 잘 안 벌어질 때',m:[
+[0,45,['pelvis','골반 굴리기','골반을 뒤로 둥글렸다가 앞으로 천천히 세웁니다.']],
+[0,45,['butter','무릎 벌리기','발은 바닥에 두고 두 무릎을 편한 만큼 벌렸다 모읍니다.'],0,['lbutter','누워서 나비 자세','누워서 무릎을 세우고, 두 무릎을 편한 만큼만 옆으로 엽니다.']],
+[0,60,['fig4','다리 얹고 숙이기','한쪽 발목을 반대 다리에 얹고 허리를 편 채 살짝 숙입니다. 어려우면 발을 앞으로 뻗어 둡니다.',1],0,['rock','엉덩이 뒤로 보내기','네발로 엎드려 엉덩이를 뒤꿈치 쪽으로 천천히 보냅니다. 편한 데까지만 갑니다.']],
+[1,60,['open','가슴 옆으로 열기','다리를 벌리고 앉아 한 손은 무릎을 짚고, 다른 팔을 옆으로 열며 눈으로 손을 봅니다.',1]],
+[1,60,['tap','다리 벌려 딛기','앉은 채 한 발을 옆으로 딛었다가 돌아옵니다.',1],['sidestep','옆으로 딛기','의자를 잡고 한 발을 옆으로 딛었다가 돌아옵니다.',1]],
+[2,60,['squeeze','엉덩이 조이기','앉은 채 엉덩이에 살짝 힘을 주어 키를 키웠다가 풉니다.'],['kick','다리 뒤로 보내기','의자를 잡고 허리는 세운 채 한 다리를 뒤로 살짝 보냅니다.',1],['bridge','엉덩이 들기','누워서 무릎을 세우고 엉덩이를 천천히 들었다 내립니다. 허리를 꺾지 않습니다.']],
+[2,45,['ankle','발끝 당기기','발끝을 몸 쪽으로 당겼다가 천천히 내립니다.'],['anklerock','발목 앞으로 밀기','의자를 잡고 뒤꿈치를 붙인 채 무릎을 앞으로 살짝 보냅니다. 중간에 발을 바꿉니다.',1]]
+]},
+{n:'무릎',s:'일어설 때 무릎이 불편할 때',m:[
+[0,45,['ankle','발끝 당기기','발끝을 몸 쪽으로 당겼다가 천천히 내립니다.']],
+[0,60,['slide','발 밀고 당기기','앉은 채 발바닥을 바닥에 대고 앞으로 밀었다가 당깁니다.',1]],
+[1,60,['kneeext','무릎 펴기','앉아서 한쪽 무릎을 천천히 폈다가 내립니다. 끝에서 툭 잠그지 않습니다.',1]],
+[1,45,['lean','숙였다 세우기','허리를 편 채 상체를 앞으로 숙였다가 세웁니다.'],['hinge','엉덩이 접기','의자 등받이를 잡고 허리를 편 채 엉덩이를 뒤로 살짝 보냅니다.']],
+[2,60,['knee','앉아서 무릎 들기','허리를 세우고 무릎을 번갈아 듭니다.'],['stepback','뒤로 딛기','의자를 잡고 한 발을 뒤로 딛었다가 돌아옵니다. 깊이 앉지 않습니다.',1]],
+[2,45,['lean','일어날 준비','발을 무릎보다 조금 뒤에 두고 상체를 숙여 엉덩이가 가벼워지는 느낌까지만 갑니다.'],['stand','천천히 일어서기','상체를 숙이며 일어섰다가 천천히 앉습니다. 필요하면 손으로 짚으세요.']],
+[2,45,['seatheel','앉아서 뒤꿈치 들기','발끝은 바닥에 두고 뒤꿈치만 들었다 내립니다.'],['heel','뒤꿈치 들기','의자 등받이를 두 손으로 잡고 뒤꿈치를 천천히 들었다 내립니다.']]
+]},
+{n:'허리',s:'허리가 뻣뻣할 때',m:[
+[0,45,['breath','숨으로 깨우기','두 손을 갈비뼈에 대고 코로 들이쉬고, 입으로 길게 내쉽니다.']],
+[0,45,['pelvis','골반 굴리기','골반을 뒤로 둥글렸다가 앞으로 천천히 세웁니다.'],0,['cat','고양이 등','네발로 엎드려 등을 둥글게 올렸다가 편평하게 돌아옵니다. 고개는 편하게 둡니다.']],
+[0,60,['hug','무릎 당기기','앉아서 한쪽 허벅지 뒤를 두 손으로 잡고 살짝 당깁니다.',1],0,['lhug','누워서 무릎 당기기','누워서 한쪽 허벅지 뒤를 잡고 가슴 쪽으로 살짝 당깁니다.',1]],
+[1,60,['chop','대각선 돌리기','두 손을 모아 한쪽 위에서 반대쪽 아래로 천천히 내립니다. 빈손으로 합니다.',1]],
+[1,45,['lean','숙였다 세우기','허리를 편 채 상체를 앞으로 숙였다가 세웁니다.'],['hinge','엉덩이 접기','의자 등받이를 잡고 허리를 편 채 엉덩이를 뒤로 살짝 보냅니다.']],
+[2,60,['sideup','옆구리 세우기','한 손으로 의자 옆을 짚고 눌러 몸통을 위로 길게 세웁니다.',1],['wallside','벽 밀며 옆구리 세우기','벽 옆에 서서 팔꿈치 아래를 벽에 대고 밀며 몸통을 곧게 세웁니다.',1]],
+[2,45,['knee','앉아서 무릎 들기','배에 살짝 힘을 주고 무릎을 번갈아 듭니다.'],['march','제자리 걷기','의자를 잡고 바르게 서서 무릎을 번갈아 가볍게 듭니다.']]
+]},
+{n:'몸통',s:'앉아서만 하는 코어',m:[
+[0,45,['breath','숨으로 깨우기','두 손을 갈비뼈에 대고 코로 들이쉬고, 입으로 길게 내쉽니다.']],
+[0,45,['twist','몸통 돌리기','골반은 정면에 두고 가슴만 좌우로 천천히 돌립니다. 세게 비틀지 마세요.']],
+[1,60,['tap','다리 벌려 딛기','앉은 채 한 발을 옆으로 딛었다가 돌아옵니다.',1]],
+[1,60,['cross','무릎과 팔꿈치 가까이','손은 어깨에 두고, 무릎과 반대쪽 팔꿈치를 가까이합니다. 닿지 않아도 됩니다.',1]],
+[2,60,['reach','다리 펴며 손 뻗기','한 다리를 펴면서 반대쪽 손을 앞으로 뻗습니다. 높이 들지 않아도 됩니다.',1]],
+[2,60,['chop','대각선 돌리기','두 손을 모아 한쪽 위에서 반대쪽 아래로 천천히 내립니다. 빈손으로 합니다.',1]],
+[2,60,['sideup','옆구리 세우기','한 손으로 의자 옆을 짚고 눌러 몸통을 위로 길게 세웁니다.',1]]
+]}
+],M=C[0].m;
+var W=[['1주','앉아서','일주일에 3번','내 몸 테스트를 하고 시작합니다. 월·수·금에 하고, 돌리는 동작은 작게 합니다.'],['2주','앉아서','일주일에 3번','쉬지 않고 끝까지 이어 갑니다.'],['3~4주','앉아서','일주일에 4번','덜 되는 쪽을 먼저 합니다. 4주 끝에 다시 테스트합니다.'],['5~6주','의자 잡고','일주일에 4번','서서 하는 동작으로 올라갑니다. 불안하면 앉아서 합니다.'],['7~8주','의자 잡고 또는 매트','일주일에 5번','매트는 바닥에서 혼자 일어날 수 있는 분만 합니다. 8주 끝에 마지막 테스트를 합니다.']];
+var LN=['앉아서','의자 잡고','매트'],KEY='bono-routine-v1',st={d:[],l:0,c:0};try{var q=JSON.parse(localStorage.getItem(KEY));if(q&&Array.isArray(q.d))st={d:q.d,l:[0,1,2].indexOf(q.l)<0?0:q.l,c:C[q.c]?q.c:0}}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+function mv(i,l){var m=M[i],x=m[2+l];if(!x)x=(l===2&&m[3])?m[3]:m[2];return {ph:m[0],sec:m[1],f:x[0],n:x[1],d:x[2],two:!!x[3]}}
+function txt(t,c,s){var e=document.createElement(t);if(c)e.className=c;if(s!=null)e.textContent=s;return e}
+var figs=[],VK=' breath ankle chest pelvis twist kt hk seatheel heel seatshift shift lean stand march butter lbutter fig4 rock open tap sidestep squeeze kick bridge anklerock slide kneeext hinge stepback cat hug lhug chop sideup wallside cross reach knee ',VS=' ankle twist kt hk seatshift shift march fig4 open tap sidestep kick anklerock slide kneeext stepback hug lhug chop sideup wallside cross reach knee ';
+function hasV(k){return VK.indexOf(' '+k+' ')>=0}
+function video(box,k){var e=document.createElement('video');e.muted=true;e.loop=true;e.playsInline=true;e.setAttribute('playsinline','');e.setAttribute('muted','');e.preload='none';e.poster='v/'+k+'.jpg';e.src='v/'+k+'.mp4';e.setAttribute('aria-hidden','true');box.append(e);return e}
+var seen=window.IntersectionObserver&&!still?new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting&&!open)x.target.play().catch(function(){});else x.target.pause()})},{threshold:.4}):null;
+function plan(){var b=$('plan'),g;figs=[];b.textContent='';M=C[st.c].m;var sec=0;M.forEach(function(m){sec+=m[1]+8});$('go').textContent=C[st.c].n+' 루틴 시작 · 약 '+Math.round(sec/60)+'분';$('hm').textContent=C[st.c].n+' 루틴 동작';$('sp').textContent='';$('sl').textContent=C[st.c].n+' 루틴 · '+LN[st.l];
+ M.forEach(function(m,i){var v=mv(i,st.l);if(!i||M[i-1][0]!==m[0]){b.append(txt('p','ph',(m[0]+1)+'단계 '+A[m[0]]));g=txt('div','list');b.append(g)}
+  var c=txt('div','it'),r=txt('div');if(hasV(v.f)){var ve=video(c,v.f);if(seen)seen.observe(ve)}else figs.push(make(c,v.f));r.append(txt('em','',v.sec+'초'+(v.two?' · 좌우 절반씩':'')),txt('b','',v.n),txt('span','',v.d));c.append(r);g.append(c);
+  var tr=txt('tr');tr.append(txt('th','',(i+1)+'. '+v.n),txt('td','',v.sec+'초'),txt('td','',v.d));$('sp').append(tr)})}
+W.forEach(function(w){var tr=txt('tr');tr.append(txt('th','',w[0]),txt('td','',w[1]),txt('td','',w[2]),txt('td','',w[3]));$('weeks').append(tr)});
+var hd=txt('tr');hd.append(txt('th','',''));'월화수목금토일'.split('').forEach(function(d){hd.append(txt('th','',d))});$('sg').append(hd);for(var k=1;k<9;k++){var tr=txt('tr');tr.append(txt('th','',k+'주'));for(var j=0;j<7;j++)tr.append(txt('td'));$('sg').append(tr)}
+function day(d){return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()}
+function cal(){var n=new Date(),y=n.getFullYear(),m=n.getMonth(),c=$('cal'),last=new Date(y,m+1,0).getDate(),cnt=0;c.textContent='';for(var i=1;i<=last;i++){var on=st.d.indexOf(day(new Date(y,m,i)))>=0;cnt+=on;var e=txt('i',(on?'on':'')+(i===n.getDate()?' today':''),i);if(on)e.setAttribute('aria-label',i+'일 했음');c.append(e)}$('calt').textContent=cnt?(m+1)+'월에 '+cnt+'번 했어요.':'첫 번째 날을 채워 보세요.'}
+C.forEach(function(c,i){var l=txt('label'),x=txt('input');x.type='radio';x.name='c';x.value=i;x.checked=i===st.c;x.addEventListener('change',function(){st.c=i;save();plan()});l.append(x,txt('b','',c.n),txt('small','',c.s));$('cs').append(l)});
+document.querySelectorAll('[name=l]').forEach(function(r){r.checked=+r.value===st.l;r.addEventListener('change',function(){st.l=+r.value;save();plan()})});
+plan();cal();$('print').onclick=function(){print()};
+/* 따라 하기 */
+var cur=0,left=0,prep=true,run=false,last=0,pfig=null,pvid=null,sound=true,ac=null,wl=null,open=false,half=false,spoke=0;
+function speak(t){if(!sound||!window.speechSynthesis)return;try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t);u.lang='ko-KR';u.rate=.92;speechSynthesis.speak(u)}catch(e){}}
+function beep(f,d){if(!sound||!ac)return;try{var o=ac.createOscillator(),g=ac.createGain();o.frequency.value=f;g.gain.setValueAtTime(.16,ac.currentTime);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+d);o.connect(g);g.connect(ac.destination);o.start();o.stop(ac.currentTime+d)}catch(e){}}
+async function lock(on){try{if(on&&navigator.wakeLock)wl=await navigator.wakeLock.request('screen');else if(wl){wl.release();wl=null}}catch(e){}}
+function load(i){cur=i;var v=mv(i,st.l);prep=true;left=8;half=false;spoke=0;$('pn').textContent=C[st.c].n+' '+(i+1)+' / '+M.length;$('pp').textContent=(v.ph+1)+'단계 '+A[v.ph];$('pt').textContent=v.n;$('pd').textContent=v.d;$('pf').textContent='';$('pf').className='';pvid=null;pfig=null;if(hasV(v.f)){pvid=video($('pf'),v.f);pvid.preload='auto';pvid.half=v.two&&VS.indexOf(' '+v.f+' ')>=0;pvid.addEventListener('timeupdate',function(){if(this.half&&this.duration&&this.currentTime>=this.duration/2-.05)this.currentTime=0});$('pf').append(txt('span','ai','AI 영상'));if(run&&!still)pvid.play().catch(function(){})}else pfig=make($('pf'),v.f);$('prev').disabled=i===0;speak(v.n+'. '+v.d);show()}
+function show(){$('pc').textContent=Math.max(0,Math.ceil(left));$('pu').textContent=prep?'초 뒤 시작':(mv(cur,st.l).two?(half?'초 · 반대쪽':'초 · 덜 되는 쪽 먼저'):'초');var v=mv(cur,st.l),p=prep?0:1-left/v.sec;$('pb').style.width=((cur+p)/M.length*100).toFixed(1)+'%';$('pause').textContent=run?'잠깐 멈춤':'이어서 하기'}
+function setRun(r){run=r;last=performance.now();lock(r);if(pvid){if(r&&!still)pvid.play().catch(function(){});else pvid.pause()}if(!r&&window.speechSynthesis)speechSynthesis.cancel();show()}
+function start(){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){}open=true;document.querySelectorAll('.it video').forEach(function(x){x.pause()});$('play').hidden=false;document.body.style.overflow='hidden';load(0);setRun(true);$('pause').focus()}
+function close(){open=false;setRun(false);if(pvid){pvid.pause();pvid.removeAttribute('src');pvid.load();pvid=null}$('play').hidden=true;$('over').hidden=true;document.body.style.overflow='';$('go').focus()}
+function step(n){if(n<0)return;if(n>=M.length){done();return}load(n);setRun(true)}
+function pop(h,ps,bs){var b=$('ob');b.textContent='';b.append(txt('h2','',h));ps.forEach(function(p){b.append(txt('p','',p))});bs.forEach(function(x){var e=txt('button','btn '+x[2],x[0]);e.onclick=x[1];b.append(e)});$('over').hidden=false;b.querySelector('button').focus()}
+function done(){setRun(false);var t=day(new Date());if(st.d.indexOf(t)<0)st.d.push(t);save();cal();$('pb').style.width='100%';speak('오늘 루틴을 마쳤습니다. 잘하셨어요.');pop('오늘도 되돌렸어요',['잠시 앉아서 숨을 고르고 물 한 모금 드세요.','오늘 날짜에 표시해 두었어요.'],[['마치기',close,'navy']])}
+$('go').onclick=start;$('quit').onclick=close;$('prev').onclick=function(){step(cur-1)};$('next').onclick=function(){step(cur+1)};$('pause').onclick=function(){setRun(!run)};
+$('snd').onclick=function(){sound=!sound;this.textContent=sound?'목소리 켜짐':'목소리 꺼짐';this.setAttribute('aria-pressed',sound);if(!sound&&window.speechSynthesis)speechSynthesis.cancel()};
+$('hurt').onclick=function(){setRun(false);pop('멈추고 앉으세요',['가슴이 아프거나, 숨이 많이 차거나, 말이 어눌하거나, 한쪽 힘이 빠지면 바로 119에 전화하세요.','관절이 아프면 오늘은 이 동작을 쉬세요. 어지러우면 나을 때까지 앉아 있고, 오늘은 그만하세요.'],[['오늘은 그만하기',close,'navy'],['이 동작만 건너뛰기',function(){$('over').hidden=true;step(cur+1)},'line'],['119에 전화하기',function(){location.href='tel:119'},'line']])};
+document.addEventListener('keydown',function(e){if(!open)return;if(e.key==='Escape')close()});
+document.addEventListener('visibilitychange',function(){if(document.hidden&&open&&run)setRun(false)});
+setInterval(function(){if(!run)return;var n=performance.now(),dt=(n-last)/1000;last=n;var b=Math.ceil(left);left-=dt;var v=mv(cur,st.l);
+ if(prep&&left<=0){prep=false;left=v.sec;beep(880,.35);if(v.two)speak('덜 되는 쪽부터 시작하세요.');else speak('시작')}
+ else if(!prep){if(v.two&&!half&&left<=v.sec/2){half=true;$('pf').className='flip';beep(660,.35);speak('이제 반대쪽')}
+  if(Math.ceil(left)!==b&&left>0&&left<=3)beep(520,.12);if(left<=0){beep(880,.5);step(cur+1);return}}
+ show()},100);
+if(!still)requestAnimationFrame(function f(now){var t=(1-Math.cos(now/1000*Math.PI/2))/2;t=t*t*(3-2*t);if(open){if(pfig&&run)draw(pfig,t)}else figs.forEach(function(o){draw(o,t)});requestAnimationFrame(f)});
+})();
+</script></body></html>

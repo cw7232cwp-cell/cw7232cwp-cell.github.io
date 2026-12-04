@@ -223,6 +223,24 @@
   .channel .ch-sub { font-size: 13.5px; color: var(--muted); margin-top: 1px; }
   .channel .arrow { font-family: var(--mono); color: var(--brass); font-size: 18px; }
 
+  .rxvid { display:grid; grid-template-columns:minmax(0,260px) 1fr; gap:22px; align-items:center; margin:28px 0 8px; }
+  .rxvid video { width:100%; aspect-ratio:9/16; border-radius:6px; background:#000; display:block; }
+  .rxvid p { margin:0 0 8px; color:var(--muted); }
+  .rxvid b { color:inherit; }
+  @media (max-width:560px) { .rxvid { grid-template-columns:1fr; } .rxvid video { max-width:300px; margin:0 auto; } }
+  .quick { padding-block: clamp(36px, 5vw, 56px) 8px; }
+  .quick h2 { font-size: clamp(24px, 3.6vw, 32px); margin: 6px 0 4px; }
+  .quick .sub { color: var(--muted); margin: 0 0 18px; }
+  .qlist { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 36px; }
+  .qlist li { display: grid; grid-template-columns: 52px 1fr; gap: 4px 16px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+  .qlist .ic { font-size: 40px; line-height: 1; grid-row: span 3; }
+  .qlist b { font-size: 19px; line-height: 1.45; font-weight: 600; }
+  .qlist p { margin: 0; color: var(--muted); font-size: 15.5px; line-height: 1.6; }
+  .qlist .row { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; gap: 12px; }
+  .qlist .meta { font-family: var(--mono); font-size: 12.5px; color: var(--muted); letter-spacing: .04em; }
+  .qlist .go { min-width: 84px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; background: var(--text); color: var(--bg); font-weight: 600; font-size: 16px; text-decoration: none; padding: 0 22px; }
+  .qlist .go:hover { background: var(--brass); }
+  @media (max-width: 760px) { .qlist { grid-template-columns: 1fr; } }
   @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
   @media (max-width: 860px) {
     .profile { grid-template-columns: 1fr; }
@@ -243,7 +261,7 @@
   section[id] { scroll-margin-top: 64px; }
 </style>
 
-<nav class="topmenu" aria-label="주요 메뉴"><div class="wrap"><a href="#about">팀보노짐</a><a href="senior/">시니어</a><a href="rx/#c-rx">운동처방</a><a href="rx/#c-yok">욕 먹고 싶을 때…</a></div></nav>
+<nav class="topmenu" aria-label="주요 메뉴"><div class="wrap"><a href="#quick">바로 해결</a><a href="#about">팀보노짐</a><a href="senior/">시니어</a><a href="rx/#c-rx">운동처방</a><a href="rx/#c-yok">욕 먹고 싶을 때…</a></div></nav>
 
 <header class="hero">
   <div class="hero-img">
@@ -270,6 +288,22 @@
 </div>
 
 <main>
+<section class="quick" id="quick" aria-labelledby="qh">
+  <div class="wrap">
+    <p class="eyebrow">바로 해결</p>
+    <h2 id="qh">이럴 때 눌러 보세요</h2>
+    <p class="sub">고르고 누르면 끝. 가입도, 로그인도 없습니다.</p>
+    <ul class="qlist">
+      <li><span class="ic" aria-hidden="true">🪑</span><b>오래 앉아 있었다면, 20초만 풀어 드릴게요.</b><p>트레이너가 센터에서 직접 찍은 고관절 스트레칭 영상을 바로 틀어 드려요.</p><div class="row"><span class="meta">20초 · 영상</span><a class="go" href="#stretch">시작</a></div></li>
+      <li><span class="ic" aria-hidden="true">📋</span><b>내 몸에 맞는 4주 운동, 처방전으로 뽑아 드릴게요.</b><p>키·나이·운동 경력 6칸만 채우면 4주 루틴과 하루 식단 기준이 나와요.</p><div class="row"><span class="meta">30초 · 무료</span><a class="go" href="rx/#c-rx">시작</a></div></li>
+      <li><span class="ic" aria-hidden="true">🧓</span><b>부모님 몸 상태, 집에서 확인해 드릴게요.</b><p>서고 앉기·균형 테스트 6가지로 덜 되는 곳을 찾고 맞는 운동을 골라 드려요.</p><div class="row"><span class="meta">5분 · 어르신</span><a class="go" href="senior/#test">시작</a></div></li>
+      <li><span class="ic" aria-hidden="true">🔊</span><b>따라만 하세요. 10분 루틴, 화면이 같이 세어 드릴게요.</b><p>의자 하나면 됩니다. 목소리로 안내하고 종이로도 뽑아 드려요.</p><div class="row"><span class="meta">10분 · 어르신</span><a class="go" href="senior/routine/">시작</a></div></li>
+      <li><span class="ic" aria-hidden="true">🔥</span><b>운동 가기 싫은 날, 정신 번쩍 들게 혼내 드릴게요.</b><p>트레이너 4명 중 한 명을 골라 핑계를 말하면 바로 혼나요.</p><div class="row"><span class="meta">19세 이상</span><a class="go" href="rx/#c-yok">시작</a></div></li>
+      <li><span class="ic" aria-hidden="true">📍</span><b>처음 오시는 분, 오기 전에 알아둘 것만 정리해 드릴게요.</b><p>오는 길, 운영 시간, 챙겨 올 것(운동복·수건)을 한 번에 보여 드려요.</p><div class="row"><span class="meta">1분</span><a class="go" href="#visit">시작</a></div></li>
+    </ul>
+  </div>
+</section>
+
   <section id="about">
     <div class="wrap">
       <div class="facts">
@@ -450,6 +484,13 @@
       <div class="notice">
         <strong>문진표 6칸, 30초면 발급</strong>
         <span class="when">4주 루틴 · 목표 열량 · 단백질 기준 · 책상 스트레칭</span>
+      </div>
+      <div class="rxvid" id="stretch">
+        <video src="img/stretch.mp4" poster="img/stretch.jpg" controls muted playsinline loop preload="none"></video>
+        <div>
+          <p><b>오래 앉아 있었다면, 20초만.</b></p>
+          <p>굳은 고관절과 골반을 푸는 스트레칭입니다. 팀보노짐 트레이너가 센터에서 직접 찍었습니다. 처방전에는 책상에서 하는 스트레칭도 들어 있습니다.</p>
+        </div>
       </div>
       <div class="cta-row">
         <a class="btn solid" href="rx/#rx">운동 처방전 받기</a>
