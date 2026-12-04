@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#11203E">
+<title>보노 시니어 밸런스 | 어르신 자세·균형 프로그램</title>
+<meta name="description" content="몸을 키우는 운동이 아니라 바른 움직임을 되찾는 어르신 프로그램. 집에서 하는 자세·균형 테스트, 추천 운동, 꼭 알아야 할 안전 정보, 기관 도입 안내.">
+<meta property="og:title" content="보노 시니어 밸런스">
+<meta property="og:description" content="키우는 운동이 아니라, 되돌리는 운동. 어르신 자세·균형 테스트와 의자 운동.">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--navy:#11203E;--navy2:#1E3054;--gold:#D6A048;--goldink:#8A5B0C;--red:#B83A22;--green:#1E6B45;--ink:#161A24;--sub:#4D5564;--line:#D9DEE8;--bg:#F4F6FA;--card:#fff;
+--serif:"Gowun Batang","Nanum Myeongjo","Apple SD Gothic Neo",serif;--sans:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;--pad:clamp(18px,5vw,56px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 19px/1.7 var(--sans);word-break:keep-all;overflow-wrap:break-word}
+img,svg{display:block;max-width:100%}a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:var(--pad)}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}ul,ol{padding:0;list-style:none}
+h1,h2{font-family:var(--serif);font-weight:700;text-wrap:balance}
+h2{font-size:clamp(29px,4.6vw,42px);line-height:1.35}
+h3{font-size:22px;line-height:1.4;font-weight:600}
+section{padding-block:clamp(56px,8vw,96px);scroll-margin-top:66px}
+.lead{color:var(--sub);margin-top:12px;max-width:40em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:10px 26px;border-radius:12px;font:600 19px/1.3 var(--sans);text-decoration:none;border:2px solid transparent;cursor:pointer}
+.gold{background:var(--gold);color:var(--navy)}.gold:hover{background:#E4B465}
+.ghost{border-color:#ffffff80;color:#fff}.ghost:hover{background:#ffffff1c}
+.navybtn{background:var(--navy);color:#fff}.navybtn:hover{background:var(--navy2)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+/* 머리 */
+.bar{background:#fff;border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:12px}
+.bar img{height:44px;width:auto}.bar a.call{font-weight:600;text-decoration:none;min-height:44px;display:flex;align-items:center;white-space:nowrap}
+.menu{position:sticky;top:0;z-index:5;background:var(--navy)}
+.menu .wrap{display:flex;gap:4px;overflow-x:auto;padding-inline:calc(var(--pad) - 10px)}
+.menu a{flex:none;color:#fff;text-decoration:none;font-weight:500;font-size:17px;padding:0 10px;min-height:52px;display:flex;align-items:center;border-bottom:3px solid transparent}
+.menu a:hover{border-color:var(--gold)}
+/* 첫 화면 */
+.hero{background:var(--navy);color:#fff;padding-block:clamp(44px,7vw,88px)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,5vw,60px);align-items:center}
+.hero h1{font-size:clamp(40px,7vw,72px);line-height:1.2}.hero h1 span{color:var(--gold);display:block}
+.hero p{font-size:clamp(19px,2.2vw,23px);color:#D3DBEA;margin:20px 0 30px;max-width:26em}
+.sym{width:100%;max-width:340px;margin:0 auto}
+/* 왜 */
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.num{background:var(--card);border-radius:16px;padding:26px 24px;border-top:5px solid var(--gold)}
+.num b{font:700 clamp(38px,5vw,52px)/1.1 var(--serif);color:var(--navy);display:block}
+.num span{display:block;margin-top:8px}.num small{display:block;color:var(--sub);font-size:16px;margin-top:6px}
+.turn{margin-top:30px;font-size:21px;font-weight:500;max-width:34em}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}.vs>div{border:2px solid var(--line);border-radius:16px;padding:24px 26px;color:var(--sub)}.vs .us{background:var(--navy);border-color:var(--navy);color:#fff}.vs .us h3{color:var(--gold)}.vs ul{margin-top:10px;display:grid;gap:6px}.vs li::before{content:"· "}
+.look{margin-top:44px}.look+.cards{margin-top:18px}
+/* 안전 상자 */
+.safe{margin-top:28px;background:#FFF3EF;border:2px solid #E4B2A5;border-radius:16px;padding:22px 24px}
+.safe h3{color:var(--red);margin-bottom:8px}.safe li{padding-left:1.1em;text-indent:-1.1em}.safe li::before{content:"· "}
+/* 카드 */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px}
+.card{background:var(--card);border-radius:16px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
+.fig{background:#E9EEF7}.fig svg{width:100%;aspect-ratio:200/185}
+.body{padding:22px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.tag{font-weight:600;font-size:16px;color:var(--goldink)}
+.body ol{counter-reset:n;display:grid;gap:6px}.body ol li{counter-increment:n;padding-left:34px;position:relative}
+.body ol li::before{content:counter(n);position:absolute;left:0;top:4px;width:24px;height:24px;border-radius:50%;background:var(--navy);color:#fff;font:600 15px/24px var(--sans);text-align:center}
+.std{margin-top:auto;background:#EEF2F9;border-radius:10px;padding:12px 14px;font-size:17px}.std b{color:var(--red)}
+.lv{margin-top:auto;border-top:1px solid var(--line);padding-top:12px;font-size:17px;display:grid;gap:4px}
+.lv div{display:grid;grid-template-columns:4.6em 1fr;gap:8px}.lv b{font-weight:600;color:var(--navy)}
+/* 결과 계산 */
+.calc{margin-top:34px;background:var(--navy);color:#fff;border-radius:20px;padding:clamp(22px,4vw,40px)}
+.calc h3{font-size:26px}.calc>p{color:#D3DBEA;margin-top:6px}
+.fields{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin:24px 0}
+.fields label{display:grid;gap:6px;font-size:17px;align-content:end}
+.fields input,.fields select{width:100%;min-height:56px;border-radius:10px;border:2px solid transparent;font:500 20px var(--sans);padding:6px 12px;background:#fff;color:var(--ink)}
+.out{margin-top:24px;display:grid;gap:12px}.out:empty{display:none}
+.res{background:#fff;color:var(--ink);border-radius:14px;padding:16px 20px;display:grid;grid-template-columns:auto 1fr;gap:4px 16px;align-items:center}
+.res i{font-style:normal;font-weight:600;border-radius:99px;padding:5px 14px;color:#fff;font-size:17px;white-space:nowrap}
+.res.ok i{background:var(--green)}.res.no i{background:var(--red)}
+.res p{grid-column:1/-1;color:var(--sub)}
+.adv{background:var(--navy2);border-radius:14px;padding:18px 20px}
+/* 단계 제목 */
+.step{display:flex;align-items:baseline;gap:14px;margin-top:46px;flex-wrap:wrap}.step b{font:700 26px var(--serif);color:var(--navy)}.step span{color:var(--sub)}
+.two{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:18px}
+/* 알아야 할 것 */
+.know{background:#fff}
+.know .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.k{border-left:4px solid var(--gold);padding:4px 0 4px 18px}.k p{color:var(--sub);margin-top:4px}
+.stop{margin-top:36px;background:var(--red);color:#fff;border-radius:18px;padding:26px 28px}
+.stop ul{display:grid;grid-template-columns:repeat(2,1fr);gap:6px 28px;margin:10px 0 12px}.stop li::before{content:"■ ";font-size:12px;vertical-align:middle}
+table{width:100%;border-collapse:collapse;font-size:18px}
+th,td{text-align:left;padding:14px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:600;white-space:nowrap;color:var(--navy)}
+.tbl{overflow-x:auto;margin-top:18px}
+h3.sub{margin-top:48px;font-size:25px}
+.no-do{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.no-do li{background:#F8E6E1;color:#8E2A16;border-radius:99px;padding:7px 18px;font-weight:500}
+/* 기관 */
+.org{background:var(--navy);color:#fff}.org .lead{color:#D3DBEA}
+.why{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:30px}
+.why li{background:var(--navy2);border-radius:14px;padding:20px 22px}.why b{display:block;color:var(--gold);font-size:21px}.why span{color:#D3DBEA}
+.org table{background:#fff;color:var(--ink);border-radius:14px;overflow:hidden}.org th,.org td{padding-inline:20px}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+.plan{background:#fff;color:var(--ink);border-radius:14px;padding:22px}.plan em{font-style:normal;color:var(--goldink);font-weight:600}.plan ul{margin-top:10px;display:grid;gap:4px;font-size:18px}.plan li::before{content:"· "}
+.report{background:#fff;color:var(--ink);border-radius:14px;padding:22px 24px;margin-top:18px}
+.report .ex{display:inline-block;background:#EEF2F9;border-radius:8px;padding:2px 12px;font-size:16px;font-weight:600;color:var(--sub)}
+.bars{display:grid;gap:16px;margin-top:16px}.bars div{display:grid;grid-template-columns:9.5em 1fr;gap:4px 14px;align-items:center}
+.bars s{text-decoration:none;display:grid;gap:5px}.bars u{text-decoration:none;display:block;border-radius:6px;min-height:28px;line-height:28px;padding-left:10px;font-size:16px;font-weight:600;white-space:nowrap}
+.bars u.a{background:#D9DEE8}.bars u.z{background:var(--gold)}
+.ask{margin-top:44px;border-top:1px solid #ffffff30;padding-top:34px}
+/* 강사 */
+.me{display:grid;grid-template-columns:320px 1fr;gap:clamp(22px,4vw,48px);align-items:center}
+.me img{border-radius:18px;width:100%}.me ul{margin-top:14px;display:grid;gap:6px}.me li::before{content:"· ";color:var(--goldink)}
+footer{background:#fff;border-top:1px solid var(--line);padding-block:36px;font-size:16px;color:var(--sub)}footer p+p{margin-top:10px}
+@media (max-width:860px){.hero .wrap,.me{grid-template-columns:1fr}.sym{max-width:220px;order:-1}.cards,.nums,.know .grid,.plans{grid-template-columns:1fr}.two,.why,.vs{grid-template-columns:1fr}.fields{grid-template-columns:1fr 1fr}.me img{max-width:320px}.hero .btn{flex:1 1 100%}}
+@media (max-width:600px){body{font-size:18px;line-height:1.62}section{padding-block:48px}.fig svg{aspect-ratio:auto;height:165px}.body{padding:16px 18px 18px;gap:8px}.safe,.stop{padding:18px 18px}.num{padding:18px 20px}h3.sub{margin-top:36px}.step{margin-top:32px}.sym{max-width:150px}.hero{padding-block:32px 40px}}
+@media (max-width:480px){.bars div,.stop ul{grid-template-columns:1fr}.bar img{height:36px}.lv div{grid-template-columns:4.2em 1fr}
+.flow tr,.weeks tr{display:block;padding:12px 18px;border-bottom:1px solid var(--line)}.flow th,.flow td,.weeks th,.weeks td{display:block;border:0;padding:2px 0!important}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.menu,.hero .row,.ask .row{display:none}body{background:#fff}}
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap"><a href="#top"><img src="img/logo.png" alt="보노 시니어 밸런스" width="900" height="191"></a><a class="call" href="tel:0312217522">031-221-7522</a></div></div>
+<nav class="menu" aria-label="페이지 메뉴"><div class="wrap"><a href="#test">테스트</a><a href="#move">추천 운동</a><a href="#know">꼭 알 것</a><a href="#org">기관 도입</a></div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <h1>키우는 운동 말고,<span>되돌리는 운동</span></h1>
+    <p>굳은 몸을 풀고, 기울어진 자세를 바로 세우고, 혼자 서고 걷는 움직임을 되찾는 어르신 프로그램입니다.</p>
+    <div class="row"><a class="btn gold" href="#test">내 몸 테스트 해보기</a><a class="btn ghost" href="#org">기관 도입 안내</a></div>
+  </div>
+  <svg class="sym" id="sym" viewBox="0 0 300 300" aria-hidden="true"><g id="symb"><circle cx="150" cy="78" r="34" fill="#fff"/><path d="M52 176 A108 108 0 0 1 248 176" fill="none" stroke="#D6A048" stroke-width="30"/></g><rect x="50" y="232" width="200" height="22" fill="#fff"/><circle id="symd" cx="150" cy="243" r="19" fill="#D6A048"/></svg>
+</div></header>
+
+<section><div class="wrap">
+  <h2>한 번 넘어지는 일이 노후를 바꿉니다</h2>
+  <div class="nums">
+    <div class="num"><b>66.4%</b><span>다쳐서 입원한 어르신 가운데 추락·낙상이 원인인 비율</span><small>65세 이상, 질병관리청 2024년 퇴원손상통계</small></div>
+    <div class="num"><b>6,468명</b><span>75세 이상 여성 10만 명당 추락·낙상 입원</span><small>같은 통계에서 가장 높은 집단</small></div>
+    <div class="num"><b>1,024만 명</b><span>65세 이상 인구. 다섯 명 가운데 한 명</span><small>행정안전부, 2024년 12월</small></div>
+  </div>
+  <p class="turn">넘어지면 덜 움직이고, 덜 움직이면 몸이 굳고, 굳으면 다시 넘어집니다. 이 고리를 끊는 건 무거운 운동이 아니라, 원래 하던 움직임을 되찾는 일입니다.</p>
+  <div class="vs">
+    <div><h3>몸을 키우는 운동</h3><ul><li>무게를 점점 올린다</li><li>근육의 크기가 목표다</li><li>끝나면 지치고, 다칠까 걱정된다</li></ul></div>
+    <div class="us"><h3>보노 시니어 밸런스</h3><ul><li>굳은 곳을 풀고 좌우를 맞춘다</li><li>바르게 서고 걷는 것이 목표다</li><li>가진 근육을 깨워 매일 쓰게 한다</li></ul></div>
+  </div>
+</div></section>
+
+<section id="test" style="background:#fff"><div class="wrap">
+  <h2>내 몸, 지금 어떤지 먼저 보세요</h2>
+  <p class="lead">벽과 의자, 시계만 있으면 됩니다. 자세 세 가지를 보고, 균형 세 가지를 잽니다.</p>
+  <div class="safe"><h3>재기 전에 꼭</h3><ul>
+    <li>혼자 하지 마세요. 바로 옆에서 잡아 줄 사람이 있어야 합니다.</li>
+    <li>의자는 바퀴와 팔걸이가 없는 것으로, 벽에 붙여 두세요.</li>
+    <li>오늘 어지럽거나, 가슴이 답답하거나, 아픈 곳이 심하면 재지 마세요.</li>
+    <li>최근 수술했거나 1년 안에 넘어진 적이 있다면 먼저 의사와 상의하세요.</li></ul></div>
+  <h3 class="sub look">자세 보기: 좌우가 같은지 살펴보세요</h3>
+  <div class="cards">
+    <article class="card"><div class="fig" data-f="wall"></div><div class="body"><span class="tag">등과 목</span><h3>벽에 기대어 서기</h3><ol><li>뒤꿈치와 엉덩이를 벽에 댑니다</li><li>턱을 들지 말고 편하게 섭니다</li><li>뒤통수가 벽에 닿는지 봅니다</li></ol><p class="std">억지로 붙이지 마세요. 닿지 않으면 <b>등과 가슴이 굳은 편</b>일 수 있어요.</p></div></article>
+    <article class="card"><div class="fig" data-f="twist"></div><div class="body"><span class="tag">척추와 골반</span><h3>앉아서 몸통 돌리기</h3><ol><li>의자에 앉아 팔을 가슴에 모읍니다</li><li>왼쪽으로 천천히 돌려 봅니다</li><li>오른쪽과 비교합니다</li></ol><p class="std"><b>덜 돌아가는 쪽</b>을 기억하세요. 그쪽을 더 천천히 풀면 됩니다.</p></div></article>
+    <article class="card"><div class="fig" data-f="knee"></div><div class="body"><span class="tag">엉덩이 관절</span><h3>앉아서 무릎 들기</h3><ol><li>허리를 세우고 앉습니다</li><li>한쪽 무릎을 천천히 듭니다</li><li>반대쪽과 비교합니다</li></ol><p class="std">몸이 <b>뒤로 젖혀지거나 기울면</b> 그쪽 움직임이 줄어든 편이에요.</p></div></article>
+  </div>
+  <h3 class="sub look">균형 재기: 숫자로 남겨 보세요</h3>
+  <p class="lead" style="margin-top:6px">미국 질병통제예방센터(CDC)가 낙상 예방 검사에 쓰는 동작입니다.</p>
+  <div class="cards">
+    <article class="card"><div class="fig" data-f="sit"></div><div class="body"><span class="tag">하체 기능</span><h3>30초 일어서기</h3><ol><li>의자 가운데 앉아 팔을 가슴에 모읍니다</li><li>30초 동안 일어섰다 앉습니다</li><li>완전히 일어선 횟수를 셉니다</li></ol><p class="std">손을 짚어야 일어설 수 있으면 <b>0회</b>로 적습니다. 기준은 나이와 성별마다 다릅니다.</p></div></article>
+    <article class="card"><div class="fig" data-f="tandem"></div><div class="body"><span class="tag">균형</span><h3>일자로 서기</h3><ol><li>의자 옆에서 한 발을 다른 발 바로 앞에 붙입니다</li><li>눈을 뜨고 그대로 섭니다</li><li>발이 움직일 때까지 시간을 잽니다</li></ol><p class="std"><b>10초를 못 버티면</b> 넘어질 위험이 높은 편입니다.</p></div></article>
+    <article class="card"><div class="fig" data-f="walk"></div><div class="body"><span class="tag">걷기</span><h3>일어나 3m 걷기</h3><ol><li>의자에서 3m 앞에 표시를 합니다</li><li>일어나 평소 걸음으로 갔다가 돌아옵니다</li><li>다시 앉을 때까지 시간을 잽니다</li></ol><p class="std"><b>12초 이상</b>이면 넘어질 위험이 있는 편입니다.</p></div></article>
+  </div>
+  <form class="calc" id="calc">
+    <h3>결과 보기</h3><p>균형 재기에서 잰 것만 적으세요. 적은 내용은 저장하거나 보내지 않습니다.</p>
+    <div class="fields">
+      <label>나이<input id="age" type="number" inputmode="numeric" min="60" max="110" placeholder="72"></label>
+      <label>성별<select id="sex"><option value="f">여성</option><option value="m">남성</option></select></label>
+      <label>일어서기 (회)<input id="t1" type="number" inputmode="numeric" min="0" max="60"></label>
+      <label>일자 서기 (초)<input id="t2" type="number" inputmode="decimal" step="any" min="0" max="600"></label>
+      <label>3m 걷기 (초)<input id="t3" type="number" inputmode="decimal" step="any" min="1" max="300"></label>
+    </div>
+    <button class="btn gold" type="submit">결과 보기</button>
+    <div class="out" id="out" aria-live="polite"></div>
+  </form>
+</div></section>
+
+<section id="move"><div class="wrap">
+  <h2>하루 10분, 추천 운동 여덟 가지</h2>
+  <p class="lead">아프지 않은 범위에서 천천히 하세요. 세 단계 가운데 오늘 편한 것을 고르면 됩니다. 서서 하는 동작은 꼭 의자를 잡으세요.</p>
+<div class="step"><b>1단계 굳은 곳을 푼다</b></div><div class="two"><article class="card"><div class="fig" data-f="ankle"></div><div class="body"><h3>발끝 당기기</h3><p>발끝을 몸 쪽으로 당겼다가 내립니다. 걸을 때 발끝이 걸리지 않게 돕습니다.</p><div class="lv"><div><b>쉽게</b><span>한 발씩 5번</span></div><div><b>보통</b><span>한 발씩 10번</span></div><div><b>한 걸음 더</b><span>두 발 함께 15번</span></div></div></div></article>
+<article class="card"><div class="fig" data-f="chest"></div><div class="body"><h3>가슴 펴기</h3><p>두 팔을 옆으로 열며 들이쉬고, 모으며 내쉽니다. 굽은 등과 어깨를 풀어 줍니다.</p><div class="lv"><div><b>쉽게</b><span>팔을 반만 열어 5번</span></div><div><b>보통</b><span>어깨 높이로 8번</span></div><div><b>한 걸음 더</b><span>연 채로 3초 머물기</span></div></div></div></article>
+</div><div class="step"><b>2단계 제자리를 찾는다</b></div><div class="two"><article class="card"><div class="fig" data-f="pelvis"></div><div class="body"><h3>골반 굴리기</h3><p>의자에 앉아 골반을 뒤로 둥글렸다가 앞으로 세웁니다. 허리를 바로 세우는 자리를 찾습니다.</p><div class="lv"><div><b>쉽게</b><span>작게 5번</span></div><div><b>보통</b><span>천천히 8번</span></div><div><b>한 걸음 더</b><span>세운 자리에서 5초 머물기</span></div></div></div></article>
+<article class="card"><div class="fig" data-f="twist"></div><div class="body"><h3>몸통 돌리기</h3><p>골반은 정면에 두고 가슴만 천천히 돌립니다. 덜 돌아가는 쪽을 먼저 합니다. 세게 비틀지 마세요.</p><div class="lv"><div><b>쉽게</b><span>작게 좌우 3번</span></div><div><b>보통</b><span>좌우 5번</span></div><div><b>한 걸음 더</b><span>끝에서 숨 한 번 쉬기</span></div></div></div></article>
+</div><div class="step"><b>3단계 깨워서 쓴다</b></div><div class="two"><article class="card"><div class="fig" data-f="knee"></div><div class="body"><h3>앉아서 무릎 들기</h3><p>배에 살짝 힘을 주고 한쪽 무릎을 듭니다. 몸통과 다리 앞쪽을 깨웁니다.</p><div class="lv"><div><b>쉽게</b><span>발뒤꿈치만 들기</span></div><div><b>보통</b><span>한쪽씩 8번</span></div><div><b>한 걸음 더</b><span>들고 2초 머물기</span></div></div></div></article>
+<article class="card"><div class="fig" data-f="heel"></div><div class="body"><h3>뒤꿈치 들기</h3><p>의자 등받이를 잡고 뒤꿈치를 천천히 들었다 내립니다. 땅을 미는 종아리를 깨웁니다.</p><div class="lv"><div><b>쉽게</b><span>앉아서 10번</span></div><div><b>보통</b><span>두 손으로 잡고 8번</span></div><div><b>한 걸음 더</b><span>한 손으로 잡고 10번</span></div></div></div></article>
+<article class="card"><div class="fig" data-f="shift"></div><div class="body"><h3>무게 옮기기</h3><p>의자를 잡고 몸무게를 왼발, 오른발로 천천히 옮깁니다. 양쪽 다리를 고르게 씁니다.</p><div class="lv"><div><b>쉽게</b><span>두 손으로 잡고 5번</span></div><div><b>보통</b><span>한 손으로 잡고 10번</span></div><div><b>한 걸음 더</b><span>잡은 채 한 발 살짝 떼기</span></div></div></div></article>
+<article class="card"><div class="fig" data-f="stand"></div><div class="body"><h3>천천히 일어서기</h3><p>발을 무릎보다 조금 뒤에 두고, 상체를 숙이며 일어섭니다. 매일 쓰는 동작입니다.</p><div class="lv"><div><b>쉽게</b><span>손으로 짚고 3번</span></div><div><b>보통</b><span>짚고 5번, 두 번 반복</span></div><div><b>한 걸음 더</b><span>팔을 앞으로 뻗고 5번</span></div></div></div></article>
+</div>
+</div></section>
+
+<section class="know" id="know"><div class="wrap">
+  <h2>운동하기 전에 꼭 알아야 할 것</h2>
+  <div class="stop"><h3>이럴 땐 바로 멈추세요</h3><ul><li>가슴이 아프거나 조일 때</li><li>갑자기 숨이 많이 찰 때</li><li>어지럽거나 눈앞이 흐릴 때</li><li>식은땀이 나거나 속이 울렁거릴 때</li><li>관절이 찌르듯 아플 때</li><li>말이 어눌하거나 한쪽 힘이 빠질 때</li></ul><p>가슴 통증, 심한 숨참, 말이 어눌함, 한쪽 힘 빠짐, 의식이 흐려짐이 있으면 기다리지 말고 119에 전화하세요.</p></div>
+  <h3 class="sub">운동할 때 기억할 여섯 가지</h3>
+  <div class="grid">
+    <div class="k"><h3>숨을 참지 않기</h3><p>힘줄 때 숨을 참으면 혈압이 오를 수 있어요. 숫자를 소리 내어 세면 숨이 저절로 쉬어져요.</p></div>
+    <div class="k"><h3>말할 수 있는 만큼만</h3><p>옆 사람과 이야기할 수 있는 정도가 알맞아요. 말이 끊기면 쉬어 가세요.</p></div>
+    <div class="k"><h3>뻐근함과 통증 구분하기</h3><p>근육이 당기는 느낌은 괜찮아요. 관절이 찌르듯 아프면 멈추세요.</p></div>
+    <div class="k"><h3>천천히 일어나기</h3><p>누웠다면 먼저 앉고, 잠시 쉬었다가 일어서세요. 갑자기 일어나면 어지러울 수 있어요.</p></div>
+    <div class="k"><h3>신발과 바닥 살피기</h3><p>뒤축이 있는 신발을 신고, 미끄러운 바닥과 걸리는 전선을 먼저 치우세요.</p></div>
+    <div class="k"><h3>조금씩, 자주</h3><p>세계보건기구는 어르신에게 균형 운동을 포함한 여러 가지 운동을 일주일에 3일 이상 권해요. 몸 상태에 맞는 만큼만 해도 괜찮아요.</p></div>
+  </div>
+  <h3 class="sub">이런 병이 있다면</h3>
+  <div class="tbl"><table class="weeks"><tbody>
+    <tr><th>고혈압</th><td>숨을 참거나 머리를 낮게 숙이지 마세요. 평소보다 혈압이 높은 날은 쉬세요.</td></tr>
+    <tr><th>당뇨</th><td>빈속에 운동하지 마세요. 사탕이나 주스를 곁에 두고, 발에 상처가 없는지 보세요.</td></tr>
+    <tr><th>골다공증</th><td>허리를 깊이 숙이거나 세게 비틀지 마세요.</td></tr>
+    <tr><th>무릎 관절염</th><td>깊이 쪼그려 앉지 마세요. 다음 날까지 더 아프면 횟수를 줄이세요.</td></tr>
+    <tr><th>심장병 · 뇌졸중</th><td>운동을 시작하기 전에 담당 의사에게 먼저 물어보세요.</td></tr>
+    <tr><th>어지럼 · 여러 가지 약</th><td>약 때문에 어지러울 수 있어요. 의사나 약사에게 약을 확인받고 앉아서 하는 운동부터 하세요.</td></tr>
+  </tbody></table></div>
+  <h3 class="sub">보노 시니어 밸런스가 하지 않는 운동</h3>
+  <ul class="no-do"><li>무거운 무게 들기</li><li>점프</li><li>깊이 쪼그려 앉기</li><li>숨 참고 버티기</li><li>허리를 세게 비틀기</li><li>목을 크게 돌리기</li></ul>
+</div></section>
+
+<section class="org" id="org"><div class="wrap">
+  <h2>기관 담당자님께</h2>
+  <p class="lead">복지관, 보건소, 경로당, 주민센터에 찾아갑니다. 준비하실 것은 의자와 공간뿐입니다.</p>
+  <ul class="why">
+    <li><b>되돌리는 것이 목표입니다</b><span>근육 크기가 아니라 바른 자세, 좌우 균형, 혼자 걷기를 봅니다. 처음 운동하는 분도 부담이 적습니다.</span></li>
+    <li><b>안전을 먼저 설계했습니다</b><span>첫 수업 전 건강 상태를 확인하고, 수업마다 아픈 곳을 묻습니다. 서서 하는 동작은 의자를 잡고 시작합니다.</span></li>
+    <li><b>결과를 숫자로 남깁니다</b><span>시작과 끝에 같은 검사를 해서 전후 비교표를 드립니다. 사업 결과 보고에 쓰실 수 있습니다.</span></li>
+    <li><b>누구나 따라 하고, 집에서 이어집니다</b><span>같은 동작을 세 단계로 나눕니다. 수업마다 집에서 할 동작을 하나씩 드리고, 이 페이지로 다시 볼 수 있습니다.</span></li>
+  </ul>
+  <h3 class="sub">1회 60분 수업</h3>
+  <div class="tbl"><table class="flow"><tbody>
+    <tr><th>10분</th><td><b>컨디션 확인</b></td><td>오늘 아픈 곳 묻기, 호흡으로 몸 깨우기</td></tr>
+    <tr><th>15분</th><td><b>굳은 곳 풀기</b></td><td>등, 어깨, 엉덩이 관절, 발목</td></tr>
+    <tr><th>15분</th><td><b>제자리 찾기</b></td><td>골반 굴리기, 몸통 돌리기, 좌우 맞추기</td></tr>
+    <tr><th>15분</th><td><b>깨워서 쓰기</b></td><td>의자 잡고 일어서기, 무게 옮기기, 바르게 걷기</td></tr>
+    <tr><th>5분</th><td><b>마무리</b></td><td>몸 풀기, 집에서 할 동작 하나</td></tr>
+  </tbody></table></div>
+  <h3 class="sub">8주 정규 과정</h3>
+  <div class="tbl"><table class="weeks"><tbody>
+    <tr><th>1주</th><td><b>시작 검사.</b> 건강 확인, 자세 보기, 균형 재기</td></tr>
+    <tr><th>2~3주</th><td><b>굳은 곳을 푼다.</b> 발목, 엉덩이 관절, 등, 어깨</td></tr>
+    <tr><th>4~5주</th><td><b>제자리를 찾는다.</b> 골반과 몸통, 좌우 차이 줄이기</td></tr>
+    <tr><th>6~7주</th><td><b>깨워서 쓴다.</b> 일어서기, 걷기, 방향 바꾸기</td></tr>
+    <tr><th>8주</th><td><b>마침 검사.</b> 전후 비교, 혼자 하는 하루 10분 운동 만들기</td></tr>
+  </tbody></table></div>
+  <h3 class="sub">운영 방식</h3>
+  <div class="plans">
+    <div class="plan"><em>주 1~2회 · 8~12주</em><h3>정규 과정</h3><ul><li>시작과 끝 검사</li><li>결과 보고 자료 제공</li><li>회당 10~20명</li></ul></div>
+    <div class="plan"><em>1~4회</em><h3>단기 특강</h3><ul><li>낙상 예방 강좌</li><li>무릎·허리 관리 강좌</li><li>기관 행사와 연결</li></ul></div>
+    <div class="plan"><em>1~2회</em><h3>직원 교육</h3><ul><li>생활지원사, 복지사 대상</li><li>현장에서 바로 쓰는 동작</li><li>기관 자체 운영 지원</li></ul></div>
+  </div>
+  <h3 class="sub">과정이 끝나면 드리는 자료</h3>
+  <div class="report"><span class="ex">보고서 예시 (실제 기록이 아닙니다)</span>
+    <div class="bars">
+      <div><b>30초 일어서기</b><s><u class="a" style="width:45%">시작 9회</u><u class="z" style="width:60%">8주 뒤 12회</u></s></div>
+      <div><b>일자로 서기</b><s><u class="a" style="width:38%">시작 6초</u><u class="z" style="width:70%">8주 뒤 11초</u></s></div>
+      <div><b>3m 걷기 (짧을수록 좋음)</b><s><u class="a" style="width:74%">시작 13초</u><u class="z" style="width:62%">8주 뒤 11초</u></s></div>
+    </div>
+    <p style="margin-top:16px">참여자별 전후 비교표, 출석 기록, 수업 사진(동의한 분만), 만족도 조사 결과</p>
+  </div>
+  <div class="ask"><h2>시범 수업 한 번, 무료로 먼저 보세요</h2><p class="lead">기관 이름, 참여 인원, 원하는 시기를 알려 주시면 맞춰서 제안드립니다.</p>
+    <div class="row" style="margin-top:22px"><a class="btn gold" href="mailto:cw7232@naver.com?subject=%EB%B3%B4%EB%85%B8%20%EC%8B%9C%EB%8B%88%EC%96%B4%20%EB%B0%B8%EB%9F%B0%EC%8A%A4%20%EA%B8%B0%EA%B4%80%20%EB%AC%B8%EC%9D%98&amp;body=%EA%B8%B0%EA%B4%80%20%EC%9D%B4%EB%A6%84%3A%0A%EC%B0%B8%EC%97%AC%20%EC%9D%B8%EC%9B%90%3A%0A%EC%9B%90%ED%95%98%EB%8A%94%20%EC%8B%9C%EA%B8%B0%3A%0A%EC%97%B0%EB%9D%BD%EC%B2%98%3A%0A">메일로 문의하기</a><a class="btn ghost" href="tel:0312217522">전화 031-221-7522</a></div></div>
+</div></section>
+
+<section><div class="wrap me">
+  <img src="img/woong.jpg" alt="강의하는 박찬웅 대표" width="346" height="273">
+  <div><h2>박찬웅</h2><p class="lead">팀보노짐 대표 · 보노 시니어 밸런스</p><ul><li>17년째 트레이너</li><li>2014년부터 수원에서 팀보노짐 운영</li><li>용인대학교 태권도학과 졸업</li><li>생활체육지도자 자격 보유</li><li>화서시장 상인 교육, 중·고등학교 진로 강의 출강</li></ul></div>
+</div></section>
+
+<footer><div class="wrap">
+  <p>이 페이지의 검사와 운동은 일반 건강 정보이며 의사의 진단이나 치료를 대신하지 않습니다. 결과가 낮게 나왔거나 걱정되는 증상이 있으면 병원이나 보건소에서 상담하세요.</p>
+  <p>자료: <a href="https://www.kdca.go.kr/bbs/kdca/42/311589/artclView.do">질병관리청 2024년 퇴원손상통계</a> · 행정안전부 주민등록 인구(2024년 12월) · <a href="https://www.cdc.gov/steadi/media/pdfs/STEADI-Assessment-4Stage-508.pdf">CDC STEADI 낙상 검사</a> · <a href="https://www.who.int/europe/news-room/fact-sheets/item/physical-activity">세계보건기구 신체활동 권고</a></p>
+  <p>팀보노짐 · 경기 수원시 권선구 세권로195번길 33, 201호 · 031-221-7522 · <a href="../">팀보노짐 홈페이지</a></p>
+</div></footer>
+<script>
+/* 움직이는 그림: 자세 A와 B 사이를 오간다 */
+(function(){
+var N='#11203E',L='#8C9AB5',G='#D6A048',W=9;
+var chair=[[[56,124],[112,124]],[[58,124],[54,66]],[[62,124],[60,168]],[[106,124],[108,168]]];
+var chairR=[[[138,124],[186,124]],[[138,124],[140,88]],[[142,124],[140,168]],[[182,124],[184,168]]];
+var chairL=[[[14,124],[58,124]],[[58,124],[56,94]],[[18,124],[16,168]],[[54,124],[56,168]]];
+/* h:머리 [A,B], s:선 [[색, A점들, B점들]] */
+var P={
+ankle:{c:chair,h:[[86,44],[86,44]],s:[[N,[[86,66],[86,116],[130,116],[130,162],[152,146]],[[86,66],[86,116],[130,116],[130,162],[154,166]]],[N,[[86,72],[96,96],[112,108]],[[86,72],[96,96],[112,108]]]]},
+chest:{c:[[[66,134],[134,134]],[[70,134],[68,168]],[[130,134],[132,168]]],h:[[100,44],[100,42]],s:[[N,[[100,66],[100,124]],[[100,64],[100,124]]],[N,[[100,124],[82,132],[80,166]],[[100,124],[82,132],[80,166]]],[N,[[100,124],[118,132],[120,166]],[[100,124],[118,132],[120,166]]],[G,[[100,72],[76,92],[94,100]],[[100,70],[66,78],[34,70]]],[G,[[100,72],[124,92],[106,100]],[[100,70],[134,78],[166,70]]]]},
+stand:{c:chair,h:[[92,44],[126,30]],s:[[N,[[88,66],[86,116],[130,116],[122,164],[142,166]],[[122,52],[120,104],[124,134],[122,164],[142,166]]],[G,[[88,72],[108,92],[134,90]],[[122,60],[142,76],[164,72]]]]},
+sit:{c:chair,h:[[92,44],[126,30]],s:[[N,[[88,66],[86,116],[130,116],[122,164],[142,166]],[[122,52],[120,104],[124,134],[122,164],[142,166]]],[G,[[88,72],[108,88],[94,78]],[[122,60],[140,78],[126,66]]]]},
+knee:{c:chair,h:[[86,44],[86,44]],s:[[L,[[86,116],[130,116],[130,164],[150,166]],[[86,116],[130,116],[130,164],[150,166]]],[N,[[86,66],[86,116]],[[86,66],[86,116]]],[G,[[86,116],[130,116],[130,162],[150,164]],[[86,116],[126,92],[134,138],[154,138]]],[N,[[86,72],[92,96],[84,116]],[[86,72],[92,96],[84,116]]]]},
+wall:{c:[[[48,14],[48,172]]],h:[[88,44],[68,36]],s:[[N,[[74,66],[60,88],[62,112],[66,138],[62,164],[84,166]],[[64,58],[60,86],[62,112],[66,138],[62,164],[84,166]]],[G,[[72,70],[80,92],[78,114]],[[64,62],[70,88],[70,112]]]]},
+pelvis:{c:chair.slice(0,1).concat(chair.slice(2)),h:[[104,56],[88,44]],s:[[N,[[94,74],[76,94],[86,116]],[[88,66],[92,92],[86,116]]],[N,[[86,116],[130,116],[130,164],[150,166]],[[86,116],[130,116],[130,164],[150,166]]],[G,[[94,80],[104,96],[112,110]],[[88,72],[98,92],[108,108]]]]},
+twist:{c:[[[66,134],[134,134]],[[70,134],[68,168]],[[130,134],[132,168]]],h:[[94,44],[106,44]],s:[[N,[[100,66],[100,124]],[[100,66],[100,124]]],[N,[[100,124],[82,132],[80,166]],[[100,124],[82,132],[80,166]]],[N,[[100,124],[118,132],[120,166]],[[100,124],[118,132],[120,166]]],[G,[[92,70],[60,82],[78,92]],[[84,72],[104,94],[122,88]]],[G,[[116,72],[96,94],[78,88]],[[108,70],[140,82],[122,92]]]]},
+heel:{c:chairR,h:[[92,38],[94,28]],s:[[N,[[92,60],[92,110],[92,138]],[[94,50],[94,100],[94,128]]],[G,[[92,138],[90,164],[110,166]],[[94,128],[92,152],[110,166]]],[N,[[92,68],[114,92],[138,90]],[[94,58],[116,84],[138,90]]]]},
+shift:{c:chairL,h:[[92,36],[118,36]],s:[[N,[[94,58],[96,108]],[[116,58],[114,108]]],[N,[[96,108],[88,138],[84,166]],[[114,108],[98,138],[84,166]]],[N,[[96,108],[114,138],[128,166]],[[114,108],[122,138],[128,166]]],[G,[[94,66],[74,86],[58,94]],[[116,66],[86,84],[58,94]]],[N,[[94,66],[110,88],[112,110]],[[116,66],[130,88],[132,110]]]]},
+tandem:{c:chairR,h:[[98,36],[102,36]],s:[[N,[[99,58],[100,108]],[[101,58],[100,108]]],[L,[[100,108],[92,136],[82,166],[100,166]],[[100,108],[92,136],[82,166],[100,166]]],[G,[[100,108],[108,136],[104,166],[124,166]],[[100,108],[108,136],[104,166],[124,166]]],[N,[[99,66],[76,82],[58,92]],[[101,66],[78,84],[60,98]]],[N,[[99,66],[122,84],[140,98]],[[101,66],[124,82],[142,92]]]]},
+walk:{c:[[[12,130],[44,130]],[[14,130],[12,86]],[[16,130],[14,168]],[[42,130],[44,168]]],h:[[100,36],[122,36]],s:[[N,[[98,58],[96,108]],[[120,58],[118,108]]],[L,[[96,108],[114,136],[118,164],[134,166]],[[118,108],[114,138],[92,160],[104,168]]],[G,[[96,108],[90,138],[68,160],[82,168]],[[118,108],[136,136],[140,164],[156,166]]],[N,[[98,66],[84,88],[88,106]],[[120,66],[128,88],[142,98]]]]}};
+var S='http://www.w3.org/2000/svg',items=[],still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function el(n,a,p){var e=document.createElementNS(S,n);for(var k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e}
+function mix(a,b,t){return [a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t]}
+document.querySelectorAll('.fig').forEach(function(d){
+ var p=P[d.getAttribute('data-f')],svg=el('svg',{viewBox:'0 0 200 185','aria-hidden':'true'},d),o={p:p,l:[],on:false};
+ el('line',{x1:8,y1:173,x2:192,y2:173,stroke:'#B9C4D8','stroke-width':4},svg);
+ p.c.forEach(function(q){el('line',{x1:q[0][0],y1:q[0][1],x2:q[1][0],y2:q[1][1],stroke:'#A9B5CC','stroke-width':6,'stroke-linecap':'round'},svg)});
+ p.s.forEach(function(s){o.l.push(el('polyline',{fill:'none',stroke:s[0],'stroke-width':W,'stroke-linecap':'round','stroke-linejoin':'round'},svg))});
+ o.h=el('circle',{r:16,fill:N},svg);items.push(o);draw(o,still?1:0);
+ new IntersectionObserver(function(e){o.on=e[0].isIntersecting}).observe(d);
+});
+function draw(o,t){var h=mix(o.p.h[0],o.p.h[1],t);o.h.setAttribute('cx',h[0]);o.h.setAttribute('cy',h[1]);
+ o.p.s.forEach(function(s,i){o.l[i].setAttribute('points',s[1].map(function(a,j){return mix(a,s[2][j],t).map(function(v){return v.toFixed(1)}).join(',')}).join(' '))})}
+var b=document.getElementById('symb'),dot=document.getElementById('symd');
+if(!still)requestAnimationFrame(function f(now){var t=(1-Math.cos(now/1000*Math.PI/1.7))/2;t=t*t*(3-2*t);
+ items.forEach(function(o){if(o.on)draw(o,t)});
+ var k=Math.max(0,1-now/5000),a=Math.sin(now/330)*9*k;b.setAttribute('transform','rotate('+a.toFixed(2)+' 150 200)');dot.setAttribute('cx',(150+a*5).toFixed(1));
+ requestAnimationFrame(f)});
+})();
+/* 결과 계산: CDC STEADI 기준 */
+(function(){
+var T=[[60,14,12],[65,12,11],[70,12,10],[75,11,10],[80,10,9],[85,8,8],[90,7,4]];
+var $=function(i){return document.getElementById(i)};
+function num(i){var v=$(i).value.trim();return v===''?null:Number(v)}
+function add(out,ok,name,txt){var d=document.createElement('div');d.className='res '+(ok?'ok':'no');var i=document.createElement('i');i.textContent=ok?'기준 이상':'기준보다 낮음';var b=document.createElement('b');b.textContent=name;var p=document.createElement('p');p.textContent=txt;d.append(i,b,p);out.append(d)}
+function note(out,t){var d=document.createElement('div');d.className='adv';d.textContent=t;out.append(d)}
+$('calc').addEventListener('submit',function(e){e.preventDefault();var out=$('out');out.textContent='';
+ var age=num('age'),m=$('sex').value==='m',a=num('t1'),b=num('t2'),c=num('t3'),low=[],n=0;
+ if(a===null&&b===null&&c===null){note(out,'잰 기록을 하나 이상 적어 주세요.');return}
+ if(a!==null){var r=null;if(age!==null&&age>=60&&age<=94)T.forEach(function(x){if(age>=x[0])r=x});
+  if(!r)note(out,'일어서기 결과는 60세부터 94세까지 볼 수 있어요. 나이를 적어 주세요.');
+  else{var s=m?r[1]:r[2],ok=a>=s;n++;add(out,ok,'30초 일어서기 '+a+'회','같은 나이대 '+(m?'남성':'여성')+' 기준은 '+s+'회 이상입니다.');if(!ok)low.push('천천히 일어서기')}}
+ if(b!==null){var ok2=b>=10;n++;add(out,ok2,'일자로 서기 '+b+'초','기준은 10초 이상입니다.');if(!ok2)low.push('무게 옮기기')}
+ if(c!==null){var ok3=c<12;n++;add(out,ok3,'일어나 3m 걷기 '+c+'초','기준은 12초 미만입니다.');if(!ok3)low.push('발끝 당기기, 뒤꿈치 들기')}
+ if(!n)return;
+ if(low.length)note(out,'먼저 해 볼 운동: '+low.join(', ')+'. 낮게 나온 항목이 있으니 보건소나 병원에서 낙상 상담도 받아 보세요.');
+ else note(out,'잰 항목은 모두 기준 이상이에요. 추천 운동으로 지금의 움직임을 지켜 주세요. 최근 넘어진 적이 있다면 결과와 상관없이 상담을 받으세요.');
+});})();
+</script>
+</body></html>

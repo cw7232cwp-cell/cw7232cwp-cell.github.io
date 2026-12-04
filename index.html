@@ -238,11 +238,12 @@
   .topmenu .wrap { display: flex; gap: 6px; padding-block: 8px; overflow-x: auto; }
   .topmenu a { flex: none; display: flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 12px; border: 1px solid var(--line-strong); border-radius: 999px; font-size: 15px; font-weight: 500; color: var(--text); text-decoration: none; }
   .topmenu a:hover { border-color: var(--brass); color: var(--brass); }
+  @media (max-width: 430px) { .topmenu .wrap { gap: 4px; padding-inline: 8px; } .topmenu a { padding: 0 8px; font-size: 14.5px; } }
   .topmenu small { font-size: 12px; color: var(--muted); }
   section[id] { scroll-margin-top: 64px; }
 </style>
 
-<nav class="topmenu" aria-label="주요 메뉴"><div class="wrap"><a href="#about">팀보노짐</a><a href="rx/#c-rx">운동처방</a><a href="rx/#c-yok">욕 먹고 싶을 때…</a></div></nav>
+<nav class="topmenu" aria-label="주요 메뉴"><div class="wrap"><a href="#about">팀보노짐</a><a href="senior/">시니어</a><a href="rx/#c-rx">운동처방</a><a href="rx/#c-yok">욕 먹고 싶을 때…</a></div></nav>
 
 <header class="hero">
   <div class="hero-img">
@@ -417,6 +418,24 @@
             <p>햇살이 들어오는 밝은 공간에서 운동합니다. 답답한 지하 헬스장과는 공기부터 다릅니다.</p>
           </div>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="senior">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">어르신 · 기관 프로그램</p>
+        <h2>보노 시니어 밸런스</h2>
+        <p>몸을 키우는 운동이 아니라, 바른 움직임을 되찾는 어르신 프로그램입니다. 집에서 하는 자세·균형 테스트와 추천 운동, 꼭 알아야 할 안전 정보를 볼 수 있습니다. 복지관과 보건소, 경로당에는 직접 찾아갑니다.</p>
+      </div>
+      <div class="notice">
+        <strong>집에서 하는 내 몸 테스트</strong>
+        <span class="when">테스트 6가지 · 추천 운동 8가지 · 8주 기관 과정</span>
+      </div>
+      <div class="cta-row">
+        <a class="btn solid" href="senior/#test">내 몸 테스트 해보기</a>
+        <a class="btn" href="senior/#org">기관 도입 안내</a>
       </div>
     </div>
   </section>
