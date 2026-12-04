@@ -234,7 +234,15 @@
     .sns { grid-template-columns: 1fr; }
   }
   .st { font-style: normal; }
+  .topmenu { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); }
+  .topmenu .wrap { display: flex; gap: 8px; padding-block: 8px; overflow-x: auto; }
+  .topmenu a { flex: none; display: flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 16px; border: 1px solid var(--line-strong); border-radius: 999px; font-size: 15.5px; font-weight: 500; color: var(--text); text-decoration: none; }
+  .topmenu a:hover { border-color: var(--brass); color: var(--brass); }
+  .topmenu small { font-size: 12px; color: var(--muted); }
+  section[id] { scroll-margin-top: 64px; }
 </style>
+
+<nav class="topmenu" aria-label="주요 메뉴"><div class="wrap"><a href="#about">팀보노짐</a><a href="rx/#c-rx">운동처방</a><a href="rx/#c-yok">욕 콘텐츠 <small>19세</small></a></div></nav>
 
 <header class="hero">
   <div class="hero-img">
@@ -425,7 +433,7 @@
         <span class="when">4주 루틴 · 목표 열량 · 단백질 기준 · 책상 스트레칭</span>
       </div>
       <div class="cta-row">
-        <a class="btn solid" href="rx/">운동 처방전 받기</a>
+        <a class="btn solid" href="rx/#rx">운동 처방전 받기</a>
         <a class="btn" href="mailto:cw7232@naver.com">기관 · 단체 강의 문의</a>
       </div>
     </div>
@@ -710,7 +718,11 @@
             <div><div class="ch-label">Instagram</div><div class="ch-name">teambono_gym</div><div class="ch-sub">센터 데일리 · 팔로워 <i class="st" data-st="teambono_gym">2.4만</i></div></div>
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
-          <a class="channel" href="rx/">
+          <a class="channel" href="rx/yok/">
+            <div><div class="ch-label">욕 콘텐츠 · 19세 이상</div><div class="ch-name">욕쟁이 트레이너</div><div class="ch-sub">트레이너들이 뒤에서 나를 뭐라고 부를까?</div></div>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+          <a class="channel" href="rx/#rx">
             <div><div class="ch-label">무료 도구</div><div class="ch-name">공무원 운동 처방전</div><div class="ch-sub">4주 루틴 · 식단 기준 자동 발급</div></div>
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
