@@ -97,13 +97,14 @@
   .hero-meta span { border: 1px solid rgba(226, 200, 128, .45); color: #EBDCB4; padding: 7px 13px; border-radius: 2px; }
   .hero .eyebrow { color: var(--brass-bright); }
 
-  /* ── 24시간 눈금 ── */
+  /* ── 운영시간 눈금 ── */
   .clock { border-bottom: 1px solid var(--line); background: var(--surface); }
   .clock-in { display: grid; grid-template-columns: auto 1fr; gap: clamp(18px, 4vw, 48px); align-items: center; padding-block: 26px; }
   .clock-label { font-family: var(--mono); font-size: 12px; letter-spacing: .16em; color: var(--muted); text-transform: uppercase; white-space: nowrap; }
   .ticks { display: grid; grid-template-columns: repeat(24, 1fr); align-items: end; gap: 3px; height: 34px; }
   .ticks i { display: block; height: 9px; background: var(--line-strong); border-radius: 1px; }
   .ticks i:nth-child(6n + 1) { height: 22px; background: var(--brass); }
+  .ticks i:nth-child(-n + 6), .ticks i:nth-child(24) { opacity: .25; }
 
   /* ── 강점 목록 ── */
   .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1px; background: var(--line); border-block: 1px solid var(--line); }
@@ -232,6 +233,7 @@
     .cv li { grid-template-columns: 1fr; gap: 2px; }
     .sns { grid-template-columns: 1fr; }
   }
+  .st { font-style: normal; }
 </style>
 
 <header class="hero">
@@ -243,7 +245,7 @@
     <h1><em>17년 경력 트레이너</em>가<br>직접 운영하는 헬스장</h1>
     <p class="hero-lede">대표 박찬웅. 수원에서 12년, 바디프로필 800명의 변화를 함께했습니다. 그리고 PT는 강요하지 않습니다.</p>
     <div class="hero-meta">
-      <span>24시간 연중무휴</span>
+      <span>매일 06:00–23:00</span>
       <span>지하 아닌 2층 통창</span>
       <span>생활체육지도자 자격 보유</span>
       <span>인바디 자유 이용</span>
@@ -253,7 +255,7 @@
 
 <div class="clock">
   <div class="wrap clock-in">
-    <div class="clock-label">00 — 24 / 연중무휴</div>
+    <div class="clock-label">06 — 23 / 매일</div>
     <div class="ticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   </div>
 </div>
@@ -265,7 +267,7 @@
         <div class="fact"><b>17년</b><span>트레이너 경력</span></div>
         <div class="fact"><b>우승 6회</b><span>피트니스 대회 1위 · 오버롤 포함</span></div>
         <div class="fact"><b>800+</b><span>바디프로필 성공 회원</span></div>
-        <div class="fact"><b>28만</b><span>SNS 누적 팔로워</span></div>
+        <div class="fact"><b><i class="st" data-st="total">97만</i></b><span>SNS 전 채널 팔로워 합산</span></div>
       </div>
     </div>
     <div class="wrap" style="margin-top: clamp(40px, 6vw, 64px)">
@@ -284,14 +286,17 @@
             현장에서 가르치는 일과 함께 트레이너 브랜딩 강의, 잡지와 화보 모델 활동도 이어오고 있습니다.
           </p>
           <div class="sns">
+            <a href="https://www.tiktok.com/@teambono_ace" target="_blank" rel="noopener">
+              <b><i class="st" data-st="tiktok">64만</i></b><small>TIKTOK · teambono_ace</small>
+            </a>
             <a href="https://www.instagram.com/teambono_ace/" target="_blank" rel="noopener">
-              <b>18.7만</b><small>INSTAGRAM · teambono_ace</small>
+              <b><i class="st" data-st="teambono_ace">18.6만</i></b><small>INSTAGRAM · teambono_ace</small>
             </a>
             <a href="https://www.facebook.com/cw7232/" target="_blank" rel="noopener">
-              <b>5.5만</b><small>FACEBOOK · 박찬웅</small>
+              <b><i class="st" data-st="facebook">5.7만</i></b><small>FACEBOOK · 박찬웅</small>
             </a>
             <a href="https://www.youtube.com/@unsik_diet" target="_blank" rel="noopener">
-              <b>4.4만</b><small>YOUTUBE · @unsik_diet</small>
+              <b><i class="st" data-st="unsik_diet">4.4만</i></b><small>YOUTUBE · @unsik_diet</small>
             </a>
           </div>
         </div>
@@ -372,8 +377,8 @@
         <article class="point">
           <div class="no">02</div>
           <div>
-            <h3>24시간 연중무휴</h3>
-            <p>새벽 운동도, 퇴근 후 늦은 운동도 원하는 시간에 하실 수 있습니다. 명절 연휴에도 문을 엽니다.</p>
+            <h3>매일 06:00–23:00</h3>
+            <p>출근 전 아침 운동도, 퇴근 후 저녁 운동도 하실 수 있습니다. 명절 연휴에도 문을 엽니다.</p>
           </div>
         </article>
         <article class="point">
@@ -480,7 +485,7 @@
       </div>
 
       <div class="notice" style="margin-bottom: clamp(28px, 4vw, 44px)">
-        <strong>추석 연휴에도 24시간 운영</strong>
+        <strong>추석 연휴에도 정상 운영</strong>
         <span class="when">9월 24일(목) — 27일(일)</span>
         <span>영수증 리뷰 작성 시 일일권 10,000원</span>
       </div>
@@ -567,7 +572,7 @@
               <small>권선시장에서 도보 3분</small>
             </dd>
             <dt>영업시간</dt>
-            <dd>24시간 · 연중무휴</dd>
+            <dd>매일 06:00–23:00</dd>
             <dt>전화</dt>
             <dd><a href="tel:0312217522">031-221-7522</a></dd>
           </dl>
@@ -595,15 +600,16 @@
       <div class="sec-head">
         <p class="eyebrow">광고 · 협찬 문의</p>
         <h2>브랜드와 함께 일합니다</h2>
-        <p>17년 경력 트레이너이자 피트니스 모델로, 합산 28만 명이 보는 채널에서 제품과 브랜드를 소개합니다. 촬영 공간이 필요한 협업은 권선동 센터에서 바로 진행할 수 있습니다. 광고 단가는 협업 형태와 기간에 따라 달라서 문의 주시면 안내해 드립니다.</p>
+        <p>17년 경력 트레이너이자 피트니스 모델로, 팔로워 합산 <i class="st" data-st="total">97만</i>인 채널에서 제품과 브랜드를 소개합니다. 촬영 공간이 필요한 협업은 권선동 센터에서 바로 진행할 수 있습니다. 광고 단가는 협업 형태와 기간에 따라 달라서 문의 주시면 안내해 드립니다.</p>
         <p style="margin:10px 0 0;font-family:var(--mono);font-size:13.5px;letter-spacing:.03em">제안 · 견적 문의 <a href="mailto:cw7232@naver.com" style="color:var(--brass);text-decoration:none;border-bottom:1px solid var(--brass)">cw7232@naver.com</a></p>
       </div>
 
       <div class="reach">
-        <div class="reach-item"><b>18.7만</b><span>인스타그램 · teambono_ace</span></div>
-        <div class="reach-item"><b>5.5만</b><span>페이스북 · 박찬웅</span></div>
-        <div class="reach-item"><b>4.4만</b><span>유튜브 · @unsik_diet</span></div>
-        <div class="reach-item"><b>32만</b><span>전 채널 합산</span></div>
+        <div class="reach-item"><b><i class="st" data-st="tiktok">64만</i></b><span>틱톡 · teambono_ace</span></div>
+        <div class="reach-item"><b><i class="st" data-st="teambono_ace">18.6만</i></b><span>인스타그램 · teambono_ace</span></div>
+        <div class="reach-item"><b><i class="st" data-st="facebook">5.7만</i></b><span>페이스북 · 박찬웅</span></div>
+        <div class="reach-item"><b><i class="st" data-st="unsik_diet">4.4만</i></b><span>유튜브 · @unsik_diet</span></div>
+        <div class="reach-item"><b><i class="st" data-st="total">97만</i></b><span>전 채널 합산</span></div>
       </div>
 
       <div class="profile" style="margin-top: clamp(32px, 4vw, 52px)">
@@ -652,16 +658,20 @@
       <div class="ch-group">
         <h3 class="ch-group-title">대표 박찬웅</h3>
         <div class="channels">
+          <a class="channel" href="https://www.tiktok.com/@teambono_ace" target="_blank" rel="noopener">
+            <div><div class="ch-label">TikTok</div><div class="ch-name">teambono_ace</div><div class="ch-sub">팔로워 <i class="st" data-st="tiktok">64만</i></div></div>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
           <a class="channel" href="https://www.instagram.com/teambono_ace/" target="_blank" rel="noopener">
-            <div><div class="ch-label">Instagram</div><div class="ch-name">teambono_ace</div><div class="ch-sub">팔로워 18.7만</div></div>
+            <div><div class="ch-label">Instagram</div><div class="ch-name">teambono_ace</div><div class="ch-sub">팔로워 <i class="st" data-st="teambono_ace">18.6만</i></div></div>
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
           <a class="channel" href="https://www.instagram.com/teambono_woong/" target="_blank" rel="noopener">
-            <div><div class="ch-label">Instagram</div><div class="ch-name">teambono_woong</div><div class="ch-sub">일상과 운동 기록 · 9,400</div></div>
+            <div><div class="ch-label">Instagram</div><div class="ch-name">teambono_woong</div><div class="ch-sub">일상과 운동 기록 · 팔로워 <i class="st" data-st="teambono_woong">1.9만</i></div></div>
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
           <a class="channel" href="https://www.youtube.com/@unsik_diet" target="_blank" rel="noopener">
-            <div><div class="ch-label">YouTube</div><div class="ch-name">@unsik_diet</div><div class="ch-sub">구독자 4.4만</div></div>
+            <div><div class="ch-label">YouTube</div><div class="ch-name">@unsik_diet</div><div class="ch-sub">구독자 <i class="st" data-st="unsik_diet">4.4만</i></div></div>
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
           <a class="channel" href="https://clip.naver.com/@i5w65gagd2?tab=all&amp;filter=all" target="_blank" rel="noopener">
@@ -669,7 +679,7 @@
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
           <a class="channel" href="https://www.facebook.com/cw7232/" target="_blank" rel="noopener">
-            <div><div class="ch-label">Facebook</div><div class="ch-name">박찬웅</div><div class="ch-sub">팔로워 5.5만</div></div>
+            <div><div class="ch-label">Facebook</div><div class="ch-name">박찬웅</div><div class="ch-sub">팔로워 <i class="st" data-st="facebook">5.7만</i></div></div>
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
         </div>
@@ -683,7 +693,7 @@
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
           <a class="channel" href="https://www.instagram.com/teambono_bodyprofile/" target="_blank" rel="noopener">
-            <div><div class="ch-label">Instagram</div><div class="ch-name">teambono_bodyprofile</div><div class="ch-sub">바디프로필 촬영 모음 · 9,300</div></div>
+            <div><div class="ch-label">Instagram</div><div class="ch-name">teambono_bodyprofile</div><div class="ch-sub">바디프로필 촬영 모음 · 팔로워 <i class="st" data-st="teambono_bodyprofile">9,131</i></div></div>
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
         </div>
@@ -697,7 +707,7 @@
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
           <a class="channel" href="https://www.instagram.com/teambono_gym/" target="_blank" rel="noopener">
-            <div><div class="ch-label">Instagram</div><div class="ch-name">teambono_gym</div><div class="ch-sub">센터 데일리 · 2.4만</div></div>
+            <div><div class="ch-label">Instagram</div><div class="ch-name">teambono_gym</div><div class="ch-sub">센터 데일리 · 팔로워 <i class="st" data-st="teambono_gym">2.4만</i></div></div>
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
           <a class="channel" href="rx/">
@@ -723,7 +733,7 @@
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
           <a class="channel" href="tel:0312217522">
-            <div><div class="ch-label">전화</div><div class="ch-name">031-221-7522</div><div class="ch-sub">24시간 연중무휴</div></div>
+            <div><div class="ch-label">전화</div><div class="ch-name">031-221-7522</div><div class="ch-sub">매일 06:00–23:00</div></div>
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
         </div>
@@ -734,14 +744,25 @@
 <footer>
   <div class="wrap">
     <div class="name">팀보노짐 권선동</div>
-    <p style="margin:6px 0 0">경기 수원시 권선구 세권로195번길 33, 201호 · 031-221-7522 · 24시간 연중무휴</p>
+    <p style="margin:6px 0 0">경기 수원시 권선구 세권로195번길 33, 201호 · 031-221-7522 · 매일 06:00–23:00</p>
     <div class="links">
       <a href="https://map.naver.com/p/entry/place/1635259973" target="_blank" rel="noopener">네이버 플레이스</a>
       <a href="https://www.instagram.com/teambonogym/" target="_blank" rel="noopener">인스타그램 @teambonogym</a>
       <a href="https://www.instagram.com/teambono_ace/" target="_blank" rel="noopener">대표 인스타그램 @teambono_ace</a>
+      <a href="https://www.tiktok.com/@teambono_ace" target="_blank" rel="noopener">틱톡 @teambono_ace</a>
       <a href="https://talk.naver.com/WCSB53" target="_blank" rel="noopener">네이버 톡톡</a>
       <a href="tel:0312217522">031-221-7522</a>
       <a href="mailto:cw7232@naver.com">광고 문의 cw7232@naver.com</a>
     </div>
   </div>
 </footer>
+<script>
+/* 팔로워 숫자: stats.json을 읽어 바꾼다. 못 읽으면 적혀 있는 숫자를 그대로 둔다 */
+fetch('stats.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+  if (!d || !d.n) return;
+  var sum = 0, k; for (k in d.n) sum += d.n[k];
+  function f(n) { return n < 10000 ? n.toLocaleString('en-US') : String(Math.round(n / 1000) / 10) + '만'; }
+  var e = document.querySelectorAll('.st');
+  for (var i = 0; i < e.length; i++) { k = e[i].getAttribute('data-st'); if (k === 'total') e[i].textContent = Math.floor(sum / 10000) + '만'; else if (d.n[k]) e[i].textContent = f(d.n[k]); }
+}).catch(function () {});
+</script>
